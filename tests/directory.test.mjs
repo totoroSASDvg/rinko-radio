@@ -18,3 +18,6 @@ const aline={builtin:true,stationuuid:D.ALINE_UUID,name:'A-Line Radio',url:'www.
 assert.equal(D.withAline([{...aline,builtin:false}],all,aline).length,1);assert.equal(D.withAline([], {...all,country:'JP'},aline).length,0);assert.equal(D.withAline([], {...all,name:'aline'},aline).length,1);assert.equal(D.withAline([], {...all,name:'jazz'},aline).length,0);
 assert.equal(D.withAline([{stationuuid:'another-aline',name:'A-Line 青春電台'}],all,aline).length,2);
 console.log('Passed: unfiltered protocols, popular/all modes, 3-page listing, UUID deduplication, unsafe links, HTTP official fallback, A-Line placement');
+const relayed={stationuuid:'12345678-1234-1234-1234-123456789abc',name:'Verified HTTP radio',url:'http://radio.example/live.mp3'};
+D.setRelays([{id:relayed.stationuuid,kind:'mp3',originalUrl:relayed.url}],'https://relay.example');const routed=D.info(relayed);assert.equal(routed.inline,true);assert.equal(routed.key,relayed.url);assert.equal(routed.relay.url,'https://relay.example/relay/'+relayed.stationuuid+'/stream.mp3');assert.equal(D.info({url:relayed.url}).relay.id,relayed.stationuuid);assert.equal(D.info({url:'http://unknown.example/live.mp3'}).inline,false);
+console.log('Passed: verified relay selection and existing favorite identity');

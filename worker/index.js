@@ -1,11 +1,49 @@
+
+function relayURL(value){try{const u=new URL(value);if(!['http:','https:'].includes(u.protocol)||u.username||u.password||/^(localhost|.*\.(local|internal))$/i.test(u.hostname))return null;if(/^\d+\.\d+\.\d+\.\d+$/.test(u.hostname)){const [a,b]=u.hostname.split('.').map(Number);if(a===0||a===10||a===127||a===169&&b===254||a===172&&b>=16&&b<=31||a===192&&b===168||a>=224)return null}if(u.hostname.includes(':'))return null;return u}catch{return null}}
+function relayResource(value,entry){const u=relayURL(value),base=new URL(entry.url);if(!u||u.origin!==base.origin||!u.pathname.startsWith(base.pathname.slice(0,base.pathname.lastIndexOf('/')+1))||!/\.(m3u8|ts|m4s|mp4|aac|mp3)$/i.test(u.pathname))return null;try{if(decodeURIComponent(u.pathname).split('/').some(p=>p==='..'||p==='.'))return null}catch{return null}return u.href}
+function relayMediaTarget(path,search,entry){try{const relative=decodeURIComponent(path);if(!relative||relative.startsWith('/')||/[\\:?#]/.test(relative)||relative.split('/').some(part=>part==='..'||part==='.'))return null;const base=new URL(entry.url);base.pathname=base.pathname.slice(0,base.pathname.lastIndexOf('/')+1)+relative;base.search=search;return relayResource(base.href,entry)}catch{return null}}
+function rewriteRadioPlaylist(text,entry,id,origin,baseURL){
+ if(!text.trimStart().startsWith('#EXTM3U')||text.length>1048576)throw Error('Not an HLS playlist');
+ const resource=value=>{const target=relayResource(new URL(value,baseURL).href,entry);if(!target)throw Error('Unsupported playlist resource');const u=new URL(target),base=new URL(entry.url),directory=base.pathname.slice(0,base.pathname.lastIndexOf('/')+1),relative=u.pathname.slice(directory.length);return origin+'/relay/'+id+'/media/'+relative.split('/').map(encodeURIComponent).join('/')+u.search};
+ return text.split(/\r?\n/).map(line=>{const value=line.trim();if(!value)return '';if(value.startsWith('#EXT-X-KEY:')&&!value.includes('METHOD=NONE'))throw Error('Encrypted streams are not relayed');if(value.startsWith('#'))return line.replace(/URI="([^"]+)"/g,(_,url)=>'URI="'+resource(url)+'"');return resource(value)}).join('\n')
+}
+async function fetchRadioSource(url,request){
+ let target=relayURL(url);if(!target)throw Error('Unsupported stream URL');
+ for(let hops=0;hops<4;hops++){
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000),headers={'User-Agent':'RinkoRadio/1.2'};const range=request.headers.get('Range');if(range&&/^bytes=\d*-\d*$/.test(range))headers.Range=range;
+  let response;try{response=await fetch(target.href,{method:request.method==='HEAD'?'HEAD':'GET',headers,redirect:'manual',signal:controller.signal})}finally{clearTimeout(timer)}
+  if(response.status>=300&&response.status<400){const next=relayURL(new URL(response.headers.get('Location')||'',target).href);await response.body?.cancel();if(!next||!(next.hostname===target.hostname||next.hostname.endsWith('.rcs.revma.com')&&target.hostname.endsWith('.rcs.revma.com')))throw Error('Unsupported stream redirect');target=next;continue}
+  return {response,url:target.href}
+ }
+ throw Error('Too many stream redirects')
+}
+async function radioRelay(request,cors){
+ const url=new URL(request.url),catalog=typeof relayRegistry==='undefined'?{}:relayRegistry;
+ if(url.pathname==='/relay/catalog.json')return new Response(JSON.stringify(Object.entries(catalog).filter(([,r])=>r.verified).map(([id,r])=>({id,kind:r.kind,originalUrl:r.originalUrl}))),{headers:{...cors,'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});
+ const match=url.pathname.match(/^\/relay\/([0-9a-f-]{36})\/(?:stream\.(m3u8|mp3|aac)|media\/(.+))$/i),entry=match&&catalog[match[1]];
+ if(!entry)return new Response('Unknown radio station',{status:404,headers:cors});
+ const isResource=match[3]!==undefined;const target=isResource?relayMediaTarget(match[3],url.search,entry):entry.url;
+ if(!target)return new Response('Unsupported radio resource',{status:400,headers:cors});
+ try{
+  const {response, url:finalURL}=await fetchRadioSource(target,request);if(!response.ok)return new Response('Radio source unavailable',{status:502,headers:cors});
+  const type=response.headers.get('Content-Type')||'',playlist=!isResource&&entry.kind==='hls'||/\.m3u8(?:$|\?)/i.test(target)||/mpegurl/i.test(type);
+  if(/text\/html/i.test(type)){await response.body?.cancel();throw Error('Source returned a web page')}
+  const headers={...cors,'Content-Type':playlist?'application/vnd.apple.mpegurl':type||({mp3:'audio/mpeg',aac:'audio/aac'}[entry.kind]||'video/mp2t'),'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Access-Control-Expose-Headers':'Content-Type, Content-Length, Content-Range, Accept-Ranges'};
+  if(request.method==='HEAD')return new Response(null,{headers});
+  if(playlist){const text=await response.text();return new Response(rewriteRadioPlaylist(text,entry,match[1],url.origin,finalURL),{headers})}
+  for(const key of ['Content-Range','Accept-Ranges']){const value=response.headers.get(key);if(value)headers[key]=value}
+  return new Response(response.body,{status:response.status,headers})
+ }catch(error){console.error('Radio relay',match[1],error.message);return new Response('Radio source unavailable',{status:502,headers:cors})}
+}
 export default {
  async fetch(request) {
   const path = new URL(request.url).pathname;
   const origin=request.headers.get('Origin');
   const allowedOrigin='https://totorosasdvg.github.io';
   const cors=origin&&origin.toLowerCase()===allowedOrigin?{'Access-Control-Allow-Origin':origin,'Vary':'Origin'}:{};
-  if(request.method==='OPTIONS'&&path.startsWith('/aline/'))return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Max-Age':'86400'}});
+  if(request.method==='OPTIONS'&&(path.startsWith('/aline/')||path.startsWith('/relay/')))return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Max-Age':'86400'}});
   if (!['GET','HEAD'].includes(request.method)) return new Response('Method not allowed',{status:405});
+  if(path.startsWith('/relay/'))return radioRelay(request,cors);
   if(path.startsWith('/aline/')) {
    const name=path.slice(7);
    if(name!=='chunklist.m3u8'&&!/^media_\d+\.ts$/.test(name)) return new Response('Not found',{status:404});

@@ -24,7 +24,7 @@ function move(n){const a=filtered(),i=a.indexOf(current);select(a[i<0?n>0?0:a.le
 id('next').onclick=()=>move(1);id('prev').onclick=()=>move(-1);id('fav').onclick=()=>toggle(current);query.oninput=render
 function render(){
 const [name,f,c,d,u]=current
-id('freq').textContent=current[6]?.mode==='external'?'WEB  /  官網收聽':current[6]==='official'?'WEB  /  A-Line 直播':f?'FM  '+f+'  MHz  /  北部':'WEB  /  自訂串流'
+id('freq').textContent=current[6]?.mode==='external'?'WEB  /  官網收聽':current[6]?.mode==='relay'?'WEB  /  站內音源轉接':current[6]==='official'?'WEB  /  A-Line 直播':f?'FM  '+f+'  MHz  /  北部':'WEB  /  自訂串流'
 $('h1').textContent=name;id('desc').textContent=d
 id('play').innerHTML=icon(9)+(current[6]?.mode==='external'?'外部收聽':current[6]==='official'?'播放 A-Line':f?'官網收聽':'播放串流')
 id('fav').innerHTML=icon(6);id('fav').style.color=liked(current)?'#b22d18':'';id('fav').className=liked(current)?'liked':''

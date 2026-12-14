@@ -20,7 +20,7 @@
    let segments=text.split(/\r?\n/).map(x=>x.trim()).filter(x=>x&&!x.startsWith('#')).map(x=>new URL(x,url).href);
    // Begin with the newest complete segment, then keep only subsequent segments.
    if(first){for(const old of segments.slice(0,-1))seen.add(old);segments=segments.slice(-1);first=false}
-   for(const segment of segments){if(seen.has(segment))continue;seen.add(segment);const data=await request(segment,s);if(session!==s)return;const audioData=RadioRecordingFormat.extractAAC(data);s.parts.push(audioData);s.bytes+=audioData.byteLength;s.ext='aac';s.type='audio/aac';if(s.bytes>=250*1048576){stop('已達單檔上限，錄音已儲存');return}}
+   for(const segment of segments){if(seen.has(segment))continue;seen.add(segment);const data=await request(segment,s);if(session!==s)return;const decoded=RadioRecordingFormat.extractAudio(data);if(s.bytes&&s.ext!==decoded.kind)throw Error('音訊格式已變更，已保留變更前的錄音');s.parts.push(decoded.data);s.bytes+=decoded.data.byteLength;s.ext=decoded.kind;s.type=decoded.kind==='mp3'?'audio/mpeg':'audio/aac';if(s.bytes>=250*1048576){stop('已達單檔上限，錄音已儲存');return}}
    if(text.includes('#EXT-X-ENDLIST')){stop('直播已結束，錄音已儲存');return}
    await new Promise(resolve=>{const done=()=>{clearTimeout(timer);s.controller.signal.removeEventListener('abort',done);resolve()};const timer=setTimeout(done,2500);s.controller.signal.addEventListener('abort',done,{once:true})});
    if(s.controller.signal.aborted)return;text=await request(url,s,'text')
