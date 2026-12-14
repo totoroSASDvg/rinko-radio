@@ -1,0 +1,12 @@
+{
+  "name": "rinko-radio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "聽浪 Radio：全球電台、A-Line 直播與電台音源錄音",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check public/radio.js && node --check public/world.js && node --check public/recorder.js && node --check public/recording-format.js",
+    "dev": "node scripts/dev.mjs"
+  }
+}
