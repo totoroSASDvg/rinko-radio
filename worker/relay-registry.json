@@ -691,5 +691,2477 @@
     "url": "http://test.taiwan-radio.tw:8000/ML.FM91.7",
     "kind": "mp3",
     "verified": true
+  },
+  "3e2183ea-6fa4-40ec-93b3-887ce68ae67a": {
+    "name": "SMOOTH JAZZ 24/7",
+    "originalUrl": "http://jking.cdnstream1.com/b75154_128mp3",
+    "url": "http://jking.cdnstream1.com/b75154_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d28420a4-eccf-47a2-ace1-088c7e7cb7e0": {
+    "name": "101 SMOOTH JAZZ",
+    "originalUrl": "http://jking.cdnstream1.com/b22139_128mp3",
+    "url": "http://jking.cdnstream1.com/b22139_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0d852bc8-3e82-4ad6-a945-5a81e2496b5f": {
+    "name": "101 SMOOTH JAZZ",
+    "originalUrl": "http://jking.cdnstream1.com/b22139_128mp3",
+    "url": "http://jking.cdnstream1.com/b22139_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96145775-0601-11e8-ae97-52543be04c81": {
+    "name": "WDCB 90.9 \"Jazz & Blues\" Chicago, IL",
+    "originalUrl": "http://wdcb-ice.streamguys.org/wdcb128",
+    "url": "http://wdcb-ice.streamguys.org/wdcb128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "6c1ddf4d-c407-4837-aa6c-73a99b5d598e": {
+    "name": "WDCB Jazz",
+    "originalUrl": "http://wdcb-ice.streamguys.org/wdcb128",
+    "url": "http://wdcb-ice.streamguys.org/wdcb128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7ba4c184-fc2b-11e9-bbf2-52543be04c81": {
+    "name": "NPR 24 Hour Program Stream",
+    "originalUrl": "http://npr-ice.streamguys1.com/live.mp3",
+    "url": "http://npr-ice.streamguys1.com/live.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7ab5fcfc-46ed-40be-9c47-27da8f8ef56c": {
+    "name": "LOVE RADIO Only Love Songs 70s80s90s - www.love.radio",
+    "originalUrl": "http://shoutcast3.streamingmedia.it:3162/",
+    "url": "http://shoutcast3.streamingmedia.it:3162/",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "88740aa4-085b-4158-a863-6d92d2129daa": {
+    "name": "Nostalgie New York",
+    "originalUrl": "http://c32.radioboss.fm:8139/stream",
+    "url": "http://c32.radioboss.fm:8139/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961aeb3b-0601-11e8-ae97-52543be04c81": {
+    "name": "Ambient Modern",
+    "originalUrl": "http://radio.stereoscenic.com/mod-h",
+    "url": "http://radio.stereoscenic.com/mod-h",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961fa288-0601-11e8-ae97-52543be04c81": {
+    "name": "Ambient Sleeping Pill",
+    "originalUrl": "http://radio.stereoscenic.com/asp-h",
+    "url": "http://radio.stereoscenic.com/asp-h",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9617a958-0601-11e8-ae97-52543be04c81": {
+    "name": "Radio Paradise Main Mix (EU) 320k AAC",
+    "originalUrl": "http://stream-uk1.radioparadise.com/aac-320",
+    "url": "http://stream-uk1.radioparadise.com/aac-320",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "d61e880e-e8f0-11e9-a96c-52543be04c81": {
+    "name": "Radio Paradise Main Mix 128 AAC",
+    "originalUrl": "http://stream.radioparadise.com/aac-128",
+    "url": "http://stream.radioparadise.com/aac-128",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "d88c0d24-adb2-11e9-88f4-52543be04c81": {
+    "name": "Radio Paradise Mellow Mix 320k AAC",
+    "originalUrl": "http://stream.radioparadise.com/mellow-320",
+    "url": "http://stream.radioparadise.com/mellow-320",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "96336b01-0601-11e8-ae97-52543be04c81": {
+    "name": "Hard Rock Heaven",
+    "originalUrl": "http://hydra.cdnstream.com/1521_128",
+    "url": "http://hydra.cdnstream.com/1521_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "3a8d4240-6ee9-4b04-aca5-e607feb005bf": {
+    "name": "Hard Rock Heaven",
+    "originalUrl": "http://hydra.cdnstream.com/1521_128",
+    "url": "http://hydra.cdnstream.com/1521_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "963f9bfc-0601-11e8-ae97-52543be04c81": {
+    "name": "PulseEDM Dance Music Radio",
+    "originalUrl": "http://pulseedm.cdnstream1.com:8124/1373_128",
+    "url": "http://pulseedm.cdnstream1.com:8124/1373_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0acb538a-ab84-4a23-85bf-8bf16eac5be7": {
+    "name": "PulseEDM",
+    "originalUrl": "http://pulseedm.cdnstream1.com:8124/1373_128",
+    "url": "http://pulseedm.cdnstream1.com:8124/1373_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960ac54b-0601-11e8-ae97-52543be04c81": {
+    "name": "Your Classical - Relax",
+    "originalUrl": "http://relax.stream.publicradio.org/relax.mp3",
+    "url": "http://relax.stream.publicradio.org/relax.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961dbb40-0601-11e8-ae97-52543be04c81": {
+    "name": ".977 The Mix",
+    "originalUrl": "http://15113.live.streamtheworld.com/977_MIX_SC",
+    "url": "http://15113.live.streamtheworld.com/977_MIX_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960d4bdc-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - Kickin' Country",
+    "originalUrl": "http://listen.181fm.com/181-kickincountry_128k.mp3",
+    "url": "http://listen.181fm.com/181-kickincountry_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9638c5fb-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - Christmas Smooth Jazz",
+    "originalUrl": "http://listen.181fm.com/181-xsmooth_128k.mp3",
+    "url": "http://listen.181fm.com/181-xsmooth_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c550de06-48be-11e8-b1b0-52543be04c81": {
+    "name": "Hot 108 JAMZ",
+    "originalUrl": "http://sc.hot108.com:4000/",
+    "url": "http://sc.hot108.com:4000/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96274cbb-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - 80s Metal FM",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5186_128",
+    "url": "http://bigrradio.cdnstream1.com/5186_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628a1ee-0601-11e8-ae97-52543be04c81": {
+    "name": "2000 FM - RnB & Hip-Hop",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5105_128",
+    "url": "http://bigrradio.cdnstream1.com/5105_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a20f2c78-374d-49fc-96eb-d73bfd28bacb": {
+    "name": "104 Christmas Hits (Radiostorm)",
+    "originalUrl": "http://hestia2.cdnstream.com/1077_64",
+    "url": "http://hestia2.cdnstream.com/1077_64",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "960cc332-0601-11e8-ae97-52543be04c81": {
+    "name": "Bassdrive",
+    "originalUrl": "http://ice.bassdrive.net/stream",
+    "url": "http://ice.bassdrive.net/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961b7325-0601-11e8-ae97-52543be04c81": {
+    "name": ".977 80s",
+    "originalUrl": "http://26433.live.streamtheworld.com/977_80_SC",
+    "url": "http://26433.live.streamtheworld.com/977_80_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961d9b63-0601-11e8-ae97-52543be04c81": {
+    "name": ".977 Country",
+    "originalUrl": "http://24293.live.streamtheworld.com:3690/977_COUNTRY_SC",
+    "url": "http://24293.live.streamtheworld.com:3690/977_COUNTRY_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961787d1-0601-11e8-ae97-52543be04c81": {
+    "name": "Frisky",
+    "originalUrl": "http://stream2.friskyradio.com/frisky_mp3_hi",
+    "url": "http://stream2.friskyradio.com/frisky_mp3_hi",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "f4562879-908f-4dc8-8908-d6c78b238e69": {
+    "name": "Your Classical - Peaceful Piano",
+    "originalUrl": "http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3",
+    "url": "http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96224885-0601-11e8-ae97-52543be04c81": {
+    "name": "WBBR 1130 \"Bloomberg Radio\" New York, NY",
+    "originalUrl": "http://14123.live.streamtheworld.com/WBBRAMAAC_SC",
+    "url": "http://14123.live.streamtheworld.com/WBBRAMAAC_SC",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "1125f06b-01ff-4794-b347-e83128ec4a9f": {
+    "name": "The Ultimate Art Bell",
+    "originalUrl": "http://stream.willstare.com:8450/",
+    "url": "http://stream.willstare.com:8450/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0e59d7f8-45c5-4cab-bc7e-cb9865a34946": {
+    "name": "WUNC 91.5 NPR Newscast",
+    "originalUrl": "http://pd.npr.org/anon.npr-mp3/npr/news/newscast.mp3",
+    "url": "http://pd.npr.org/anon.npr-mp3/npr/news/newscast.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7c5041a5-5572-4973-8625-b8c3cc179a94": {
+    "name": "HD Radio - Classic Rock (USA) 128k mp3",
+    "originalUrl": "http://hdradioclassicrock-rfritschka.radioca.st/;",
+    "url": "http://hdradioclassicrock-rfritschka.radioca.st/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "16ad6c66-f145-4c6d-8315-d54533479710": {
+    "name": "Planet HipHop (MRG.fm)",
+    "originalUrl": "http://listen.mrg.fm:8100/stream",
+    "url": "http://listen.mrg.fm:8100/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a509502d-1ba7-4d51-9791-0be5a7d5ec34": {
+    "name": "KEXP 90.3 FM Seattle, WA",
+    "originalUrl": "http://live-mp3-128.kexp.org/kexp128.mp3",
+    "url": "http://live-mp3-128.kexp.org/kexp128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9612308f-0601-11e8-ae97-52543be04c81": {
+    "name": "Frisky Deep",
+    "originalUrl": "http://deep.friskyradio.com/friskydeep_aachi",
+    "url": "http://deep.friskyradio.com/friskydeep_aachi",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "cf5ceec3-06d8-11e9-a80b-52543be04c81": {
+    "name": "SomaFM Christmas Rocks!",
+    "originalUrl": "http://ice6.somafm.com/xmasrocks-128-mp3",
+    "url": "http://ice6.somafm.com/xmasrocks-128-mp3",
+    "kind": "mp3",
+    "verified": false,
+    "country": "US"
+  },
+  "080499ac-362b-4331-ab81-e518c37d6792": {
+    "name": "Radiostorm - Rock 104 - Classic Rock",
+    "originalUrl": "http://streaming.live365.com/b47785_128mp3",
+    "url": "http://ais-edge89-dal02.cdnstream.com/b47785_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "20242f2b-7d74-4ba7-b652-c33f459951ef": {
+    "name": "Absolute Chillout",
+    "originalUrl": "http://streaming.live365.com/b05055_128mp3",
+    "url": "http://ais-edge89-dal02.cdnstream.com/b05055_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9629ca98-0601-11e8-ae97-52543be04c81": {
+    "name": "WKCR 89.9 Columbia University - New York, NY",
+    "originalUrl": "http://wkcr.streamguys1.com/live",
+    "url": "http://wkcr.streamguys1.com/live",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9b8468ef-0e22-46fd-9787-d24905ce3d2e": {
+    "name": "WKCR",
+    "originalUrl": "http://wkcr.streamguys1.com/live",
+    "url": "http://wkcr.streamguys1.com/live",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "61d90ec1-615e-489b-a175-110076596a3b": {
+    "name": "WFMU",
+    "originalUrl": "http://stream2.wfmu.org/freeform-high.aac",
+    "url": "http://stream2.wfmu.org/freeform-high.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "3afa9b63-d668-43ea-ac6f-295c341baa29": {
+    "name": "Urban Radio - Hip Hop / R&B",
+    "originalUrl": "http://hydra.cdnstream.com/1536_128",
+    "url": "http://hydra.cdnstream.com/1536_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4b4d1308-9fdb-42a7-b92d-6370bc3284fe": {
+    "name": "Ambient Sleeping Pill | 128 kbps mp3",
+    "originalUrl": "http://radio.stereoscenic.com/asp-s",
+    "url": "http://radio.stereoscenic.com/asp-s",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96185a6d-0601-11e8-ae97-52543be04c81": {
+    "name": "Frisky Chill",
+    "originalUrl": "http://chill.friskyradio.com/friskychill_mp3_high",
+    "url": "http://chill.friskyradio.com/friskychill_mp3_high",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c46731e7-4163-4175-8b0d-4c512de020ef": {
+    "name": "Old School Hip Hop - Urbanradio.com",
+    "originalUrl": "http://hydra.cdnstream.com/1540_128",
+    "url": "http://hydra.cdnstream.com/1540_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628a3bb-0601-11e8-ae97-52543be04c81": {
+    "name": "2000 FM - Country",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5103_128",
+    "url": "http://bigrradio.cdnstream1.com/5103_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96288fcc-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - 80s and 90s Pop Mix",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5183_128",
+    "url": "http://bigrradio.cdnstream1.com/5183_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "be3d699a-dbd5-4057-a049-f86fa705e0e6": {
+    "name": " Aardvark Blues FM",
+    "originalUrl": "http://edge4.peta.live365.net/b77280_128mp3",
+    "url": "http://edge4.peta.live365.net/b77280_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "cf6c6afe-19bc-11ea-a620-52543be04c81": {
+    "name": "Radio Paradise Main Mix 320k AAC",
+    "originalUrl": "http://stream.radioparadise.com/aac-320",
+    "url": "http://stream.radioparadise.com/aac-320",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "9638cd23-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - Christmas Gospel",
+    "originalUrl": "http://listen.181fm.com/181-xgospel_128k.mp3",
+    "url": "http://listen.181fm.com/181-xgospel_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628a026-0601-11e8-ae97-52543be04c81": {
+    "name": "2000 FM - Alternative Rock",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5101_128",
+    "url": "http://bigrradio.cdnstream1.com/5101_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "6325b56f-42b9-45d4-8e21-4a3b03791bbf": {
+    "name": "WEOW FM 92.7",
+    "originalUrl": "http://ice42.securenetsystems.net/WEOW",
+    "url": "http://ice42.securenetsystems.net/WEOW",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "96147d8c-0601-11e8-ae97-52543be04c81": {
+    "name": "WBUR 90.9 FM Boston [MP3]",
+    "originalUrl": "http://wbur-sc.streamguys.com/wbur",
+    "url": "http://wbur-sc.streamguys.com/wbur",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96332540-0601-11e8-ae97-52543be04c81": {
+    "name": "WBUR 90.9 FM Boston [AAC+]",
+    "originalUrl": "http://wbur-sc.streamguys.com/wbur.aac",
+    "url": "http://wbur-sc.streamguys.com/wbur.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "48705146-2da6-437a-b4b1-051463003575": {
+    "name": "Radio Paradise Rock Mix (EU) 320 AAC",
+    "originalUrl": "http://stream-uk1.radioparadise.com/rock-320",
+    "url": "http://stream-uk1.radioparadise.com/rock-320",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "bb936113-0af7-4153-841d-b147d27b4849": {
+    "name": "NPR Program Stream (HLS)",
+    "originalUrl": "http://npr-hls.streamguys1.com/npr/live.aac/playlist.m3u8",
+    "url": "http://npr-hls.streamguys1.com/npr/live.aac/playlist.m3u8",
+    "kind": "hls",
+    "verified": true,
+    "country": "US"
+  },
+  "a2bd7f10-4831-416a-939c-729be46ec76a": {
+    "name": "WNYC WQXR",
+    "originalUrl": "http://stream.wqxr.org/wqxr",
+    "url": "http://stream.wqxr.org/wqxr",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961e62e2-0601-11e8-ae97-52543be04c81": {
+    "name": "KNOW 91.1 Minnesota Public Radio News - Minneapolis-St. Paul, MN",
+    "originalUrl": "http://nis.stream.publicradio.org/nis.mp3",
+    "url": "http://nis.stream.publicradio.org/nis.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960a4ad1-0601-11e8-ae97-52543be04c81": {
+    "name": "WWOZ 90.7 New Orleans, LA",
+    "originalUrl": "http://wwoz-sc.streamguys.com/wwoz-hi.mp3",
+    "url": "http://wwoz-sc.streamguys.com/wwoz-hi.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "71c1f2ab-897f-414c-b01c-5b0c185962c0": {
+    "name": "GotRadio Hip Hop Stop",
+    "originalUrl": "http://pureplay.cdnstream1.com/6041_128.mp3",
+    "url": "http://pureplay.cdnstream1.com/6041_128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4b0057a5-4885-48a0-bfde-15c964e5dcf9": {
+    "name": "AmbientRadio (MRG.fm)",
+    "originalUrl": "http://listen.mrg.fm:8888/stream",
+    "url": "http://listen.mrg.fm:8888/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96107c68-0601-11e8-ae97-52543be04c81": {
+    "name": "WSM 650 Nashville, TN",
+    "originalUrl": "http://stream01048.westreamradio.com/wsm-am-mp3",
+    "url": "http://stream01048.westreamradio.com/wsm-am-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d929ed43-bbdf-4714-a446-098cc0276e7e": {
+    "name": "70s All Hits",
+    "originalUrl": "http://ec4.yesstreaming.net:2270/",
+    "url": "http://ec4.yesstreaming.net:2270/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e3e406b3-1500-4b77-93a6-80fa6eab70a6": {
+    "name": "Deeper Shades Of House",
+    "originalUrl": "http://andromeda.housejunkie.ca:8000/radio.mp3",
+    "url": "http://andromeda.housejunkie.ca:8000/radio.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "5d6cfbe8-d086-472e-a92e-3338284671c4": {
+    "name": "MEGATON CAFE RADIO",
+    "originalUrl": "http://us2.internet-radio.com:8443/stream",
+    "url": "http://us2.internet-radio.com:8443/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96289ad5-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - Golden Oldies",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5198_128",
+    "url": "http://bigrradio.cdnstream1.com/5198_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962892f6-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - 90s Alternative Rock",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5187_128",
+    "url": "http://bigrradio.cdnstream1.com/5187_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7dc9e615-d213-4e62-bc6e-5a22e7ad1aff": {
+    "name": "Comedy Old Time Radio channel - MPIR",
+    "originalUrl": "http://s3.voscast.com:8454/stream.mp3",
+    "url": "http://s3.voscast.com:8454/stream.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "37d99ea9-8c41-4d75-bbce-fc2f3e60f2dd": {
+    "name": "Horror Theatre",
+    "originalUrl": "http://ec4.yesstreaming.net:1230/stream",
+    "url": "http://ec4.yesstreaming.net:1230/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962b79be-0601-11e8-ae97-52543be04c81": {
+    "name": "My70sRadio",
+    "originalUrl": "http://usa14.fastcast4u.com:5132/stream",
+    "url": "http://usa14.fastcast4u.com:5132/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "86152b07-2ca7-4469-b7f9-c7814cac4bea": {
+    "name": "Echoes of Bluemars Cryosleep",
+    "originalUrl": "http://streams.echoesofbluemars.org:8000/cryosleep",
+    "url": "http://streams.echoesofbluemars.org:8000/cryosleep",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "81b75fd1-aab3-42df-8ad3-578dc06fb659": {
+    "name": "Echoes of Bluemars - Crytosleep",
+    "originalUrl": "http://streams.echoesofbluemars.org:8000/cryosleep",
+    "url": "http://streams.echoesofbluemars.org:8000/cryosleep",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "904df09f-2412-11e8-91bf-52543be04c81": {
+    "name": "Thegooshradio Deep House",
+    "originalUrl": "http://eu2.fastcast4u.com:3732/stream/1/",
+    "url": "http://eu2.fastcast4u.com:3732/stream/1/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961ec4b7-0601-11e8-ae97-52543be04c81": {
+    "name": ".977 Jamz",
+    "originalUrl": "http://26343.live.streamtheworld.com/977_JAMZ_SC",
+    "url": "http://26343.live.streamtheworld.com/977_JAMZ_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961dab15-0601-11e8-ae97-52543be04c81": {
+    "name": "WHYY 90.9  Philadelphia, PA",
+    "originalUrl": "http://whyy.streamguys1.com/whyy-mp3",
+    "url": "http://whyy.streamguys1.com/whyy-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e9faf170-dd65-422e-b76b-1167a6be7aad": {
+    "name": "Indie X FM",
+    "originalUrl": "http://kathy.torontocast.com:2690/stream",
+    "url": "http://kathy.torontocast.com:2690/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960761d5-0601-11e8-ae97-52543be04c81": {
+    "name": ".977 90s",
+    "originalUrl": "http://29318.live.streamtheworld.com/977_90_SC",
+    "url": "http://29318.live.streamtheworld.com/977_90_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e6bf007f-33fa-11e9-8f31-52543be04c81": {
+    "name": "WUNC 91.5 Chapel Hill, NC",
+    "originalUrl": "http://wunc-ice.streamguys1.com/wunc-128-mp3",
+    "url": "http://wunc-ice.streamguys1.com/wunc-128-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a030301c-2fcc-4621-94f6-e09002c47fc1": {
+    "name": "Radiostorm - Comedy 104",
+    "originalUrl": "http://streaming.live365.com/b42761_64mp3",
+    "url": "http://ais-edge90-dal03.cdnstream.com/b42761_64mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4c6d60d7-26d0-413b-b678-bf455521dcfa": {
+    "name": "RadioStorm - Comedy",
+    "originalUrl": "http://streaming.live365.com/b42761_64mp3",
+    "url": "http://ais-edge90-dal03.cdnstream.com/b42761_64mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7145c05c-8b59-4553-85a0-6e9688d12925": {
+    "name": "Radiostorm - At Work 104",
+    "originalUrl": "http://streaming.live365.com/b30572_128mp3",
+    "url": "http://ais-edge90-dal03.cdnstream.com/b30572_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8a2d0315-20dd-11ea-a955-52543be04c81": {
+    "name": "Smooth Jazz 247 (new)",
+    "originalUrl": "http://streaming.live365.com/b75154_128mp3",
+    "url": "http://ais-edge90-dal03.cdnstream.com/b75154_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "095ef404-2402-4510-b71b-2bbee8c34c65": {
+    "name": "Art Bell",
+    "originalUrl": "http://cast.wizworks.net:8000/gz",
+    "url": "http://cast.wizworks.net:8000/gz",
+    "kind": "mp3",
+    "verified": false,
+    "country": "US"
+  },
+  "1eb520fb-5bef-44f2-ba53-66d3fc996fc8": {
+    "name": "Infowars AAC Stream",
+    "originalUrl": "http://streams.infowars.com/alexjonesshow-aac",
+    "url": "http://stream.alexjones.media/alexjonesshow",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "e91f98e4-35af-4342-899f-9bcacb6482ad": {
+    "name": "Infowars - Alex Jones [Talk Stream Live]",
+    "originalUrl": "http://streams1.infowars.com/alexjonesshow",
+    "url": "http://stream.alexjones.media/alexjonesshow",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "17c95b61-d616-4ac3-8991-fb08ed168574": {
+    "name": "24/7 Christmas Music Radio Station (MP3)",
+    "originalUrl": "http://streaming.live365.com/a29903",
+    "url": "http://das-edge93-live365-dal05.cdnstream.com/a29903",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e796d05e-f71b-11e9-bbf2-52543be04c81": {
+    "name": "Radio Paradise Mellow Mix 128k AAC",
+    "originalUrl": "http://stream.radioparadise.com/mellow-128",
+    "url": "http://stream.radioparadise.com/mellow-128",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "e77e4a6c-e008-4485-9257-2b05109c7fac": {
+    "name": "KCSM Jazz 91.1 FM",
+    "originalUrl": "http://ice7.securenetsystems.net/KCSM2",
+    "url": "http://ice7.securenetsystems.net/KCSM2",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a8610a2d-94d3-4390-ab0d-0b5f2e13dff6": {
+    "name": "181.FM - Classical Jazz",
+    "originalUrl": "http://listen.181fm.com/181-classicaljazz_128k.mp3",
+    "url": "http://listen.181fm.com/181-classicaljazz_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961837b1-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - Good Time Oldies Radio",
+    "originalUrl": "http://listen.181fm.com/181-goodtime_128k.mp3",
+    "url": "http://listen.181fm.com/181-goodtime_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9638ad44-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - The Buzz (Alt. Rock)",
+    "originalUrl": "http://listen.181fm.com/181-buzz_128k.mp3",
+    "url": "http://listen.181fm.com/181-buzz_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960d5190-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - Rock 181",
+    "originalUrl": "http://listen.181fm.com/181-rock_128k.mp3",
+    "url": "http://listen.181fm.com/181-rock_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8501f14b-e130-4328-80a7-85acaff0a645": {
+    "name": "a.m. ambient | 128 kbps mp3",
+    "originalUrl": "http://radio.stereoscenic.com/ama-s",
+    "url": "http://radio.stereoscenic.com/ama-s",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "2dfc4904-2a83-4cc6-8777-b1e3230f0c55": {
+    "name": "BluesRadio (MRG.fm)",
+    "originalUrl": "http://listen.mrg.fm:8188/stream",
+    "url": "http://listen.mrg.fm:8188/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "dfd6b4a9-4617-4318-b863-c820555437d5": {
+    "name": "NPR 24 Hour Program Stream",
+    "originalUrl": "http://npr-ice.streamguys1.com/live.aac",
+    "url": "http://npr-ice.streamguys1.com/live.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "961166a8-0601-11e8-ae97-52543be04c81": {
+    "name": "KEXP 90.3 Seattle, WA",
+    "originalUrl": "http://live-aacplus-64.kexp.org/kexp64.aac",
+    "url": "http://live-aacplus-64.kexp.org/kexp64.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "738363a2-edee-4ac6-b110-2ef70c4d06b9": {
+    "name": "GotRadio - 90s Alternative",
+    "originalUrl": "http://pureplay.cdnstream1.com/6039_128.mp3",
+    "url": "http://pureplay.cdnstream1.com/6039_128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4d0e856c-3766-41a3-9c89-fc947611ff11": {
+    "name": "GotRadio - Top 40",
+    "originalUrl": "http://pureplay.cdnstream1.com/6024_128.mp3",
+    "url": "http://pureplay.cdnstream1.com/6024_128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4ef31b2f-e0d0-4680-94f6-79892e86a94b": {
+    "name": "WFMU East Orange NJ \"Sheena's Jungle Room\"",
+    "originalUrl": "http://stream0.wfmu.org/sheena",
+    "url": "http://stream0.wfmu.org/sheena",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628a108-0601-11e8-ae97-52543be04c81": {
+    "name": "2000 FM - Hard Rock",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5104_128",
+    "url": "http://bigrradio.cdnstream1.com/5104_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "964a1079-0601-11e8-ae97-52543be04c81": {
+    "name": "Give the Drummer Some -- WFMU",
+    "originalUrl": "http://stream0.wfmu.org/drummer",
+    "url": "http://stream0.wfmu.org/drummer",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b61fbabb-b1c5-4fb9-92ea-8336911ee04d": {
+    "name": "Urban Radio - Hip Hop Hits",
+    "originalUrl": "http://hydra.cdnstream.com/1525_128",
+    "url": "http://hydra.cdnstream.com/1525_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b00142a4-a797-45a3-b2dd-4e08a01da2d7": {
+    "name": "181.FM 90s R&B",
+    "originalUrl": "http://listen.livestreamingservice.com/181-90srnb_128k.mp3",
+    "url": "http://listen.livestreamingservice.com/181-90srnb_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "5565dd27-8a3a-453e-9b6d-41d3a31057c1": {
+    "name": "98.1 KBEAR",
+    "originalUrl": "http://desertmountainbroadcasting.streamguys1.com/KYYA",
+    "url": "http://desertmountainbroadcasting.streamguys1.com/KYYA",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961e70ca-0601-11e8-ae97-52543be04c81": {
+    "name": "WRVO-3 BBC World Service Stream - Oswego, NY",
+    "originalUrl": "http://26423.live.streamtheworld.com/WRVOHD3_SC",
+    "url": "http://26423.live.streamtheworld.com/WRVOHD3_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628a2d4-0601-11e8-ae97-52543be04c81": {
+    "name": "2000 FM - Top 40",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5106_128",
+    "url": "http://bigrradio.cdnstream1.com/5106_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c3ddade7-bc24-45f0-ae00-abca5fe88075": {
+    "name": "Swing Street Radio",
+    "originalUrl": "http://s6.voscast.com:11312/",
+    "url": "http://s6.voscast.com:11312/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960b32a0-0601-11e8-ae97-52543be04c81": {
+    "name": "Gangstaville Radio",
+    "originalUrl": "http://stream.radio.co/s1cffd7347/listen",
+    "url": "http://stream.radio.co/s1cffd7347/listen",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "964da563-0601-11e8-ae97-52543be04c81": {
+    "name": "AlternativeRadio.us",
+    "originalUrl": "http://audiovision.cdnstream1.com/2154_128.mp3",
+    "url": "http://audiovision.cdnstream1.com/2154_128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "1d94ab1c-fa43-4a87-a745-c03251089876": {
+    "name": "Bygolly Old Time Radio",
+    "originalUrl": "http://s9.reliastream.com:8123/",
+    "url": "http://s9.reliastream.com:8123/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "964e946c-0601-11e8-ae97-52543be04c81": {
+    "name": "PureRock.US - America's Pure Rock",
+    "originalUrl": "http://rosetta.shoutca.st:8524/",
+    "url": "http://rosetta.shoutca.st:8524/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e5e93ea0-6405-4451-92a9-28cb3e38d762": {
+    "name": "Classic R&B (Star 104 / Radiostorm)",
+    "originalUrl": "http://das-edge27-sa23-lax02.cdnstream.com/1070_64",
+    "url": "http://das-edge27-sa23-lax02.cdnstream.com/1070_64",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "ffdb5ce6-88e4-11e8-aa66-52543be04c81": {
+    "name": "Radio Paradise Main Mix (EU) 64k AAC",
+    "originalUrl": "http://stream-uk1.radioparadise.com/aac-64",
+    "url": "http://stream-uk1.radioparadise.com/aac-64",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "961d4dec-0601-11e8-ae97-52543be04c81": {
+    "name": "Minnesota Public Radio Classical Music Stream",
+    "originalUrl": "http://ycradio.stream.publicradio.org/ycradio.mp3",
+    "url": "http://ycradio.stream.publicradio.org/ycradio.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e6d0a24e-6a8e-4a80-a8d1-a5b2cae886ce": {
+    "name": "White Noise Radio",
+    "originalUrl": "http://uk1.internet-radio.com:8280/stream",
+    "url": "http://uk1.internet-radio.com:8280/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b4342cf3-a7b8-469d-afb5-7f09444cbb13": {
+    "name": "Death.FM",
+    "originalUrl": "http://hi5.death.fm/",
+    "url": "http://hi5.death.fm/",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "a626bc71-2d77-11e8-91bf-52543be04c81": {
+    "name": "NYC House Radio",
+    "originalUrl": "http://www.ophanim.net:8400/;",
+    "url": "http://www.ophanim.net:8400/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962634a8-0601-11e8-ae97-52543be04c81": {
+    "name": "WFYI 90.1 Indianapolis, IN",
+    "originalUrl": "http://wfyi-iad.streamguys1.com/live",
+    "url": "http://wfyi-iad.streamguys1.com/live",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "714be7b4-841a-4759-a9f0-4d977ac2c7a7": {
+    "name": "Audio Noir",
+    "originalUrl": "http://streams.audionoir.com:8000/noir",
+    "url": "http://streams.audionoir.com:8000/noir",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961439ae-0601-11e8-ae97-52543be04c81": {
+    "name": "KJZZ 91.5 Phoenix, AZ",
+    "originalUrl": "http://stream.kjzz.org/kjzz_mp3_128",
+    "url": "http://stream.kjzz.org/kjzz_mp3_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "447ad370-b609-46ed-9352-510659855a5c": {
+    "name": "AfterHours FM (ah.fm) 192k MP3",
+    "originalUrl": "http://fr.ah.fm:8000/;",
+    "url": "http://fr.ah.fm:8000/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "869aed72-cf94-4fb5-868e-a54321c51081": {
+    "name": "Radio Paradise Main Mix 320 MP3",
+    "originalUrl": "http://stream.radioparadise.com/mp3-320",
+    "url": "http://stream.radioparadise.com/mp3-320",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "bcc3746a-a846-40ea-b462-23147ac98dc9": {
+    "name": "Radio Paradise ParaSoul - 320k AAC",
+    "originalUrl": "http://stream.radioparadise.com/parasoul-320",
+    "url": "http://stream.radioparadise.com/parasoul-320",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "74b82d3a-7cdc-48c7-b921-558b18e73ae9": {
+    "name": "Radio Paradise 2050 192k MP3",
+    "originalUrl": "http://stream.radioparadise.com/radio2050-192",
+    "url": "http://stream.radioparadise.com/radio2050-192",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d03dcd77-f8e6-11e9-bbf2-52543be04c81": {
+    "name": "Radio Paradise Rock Mix 192k MP3",
+    "originalUrl": "http://stream.radioparadise.com/rock-192",
+    "url": "http://stream.radioparadise.com/rock-192",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "2b8ed601-f71c-11e9-bbf2-52543be04c81": {
+    "name": "Radio Paradise Mellow Mix 192k MP3",
+    "originalUrl": "http://stream.radioparadise.com/mellow-192",
+    "url": "http://stream.radioparadise.com/mellow-192",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "993bd810-f8e6-11e9-bbf2-52543be04c81": {
+    "name": "Radio Paradise Rock Mix 128k AAC",
+    "originalUrl": "http://stream.radioparadise.com/rock-128",
+    "url": "http://stream.radioparadise.com/rock-128",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "94d12ec9-f3b6-4866-aa2f-6e32958bc906": {
+    "name": "Classic Country Legends Radio ",
+    "originalUrl": "http://puma.streemlion.com:3540/stream",
+    "url": "http://puma.streemlion.com:3540/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "94390c8e-ed79-4d9c-8656-74b06b1b29d7": {
+    "name": "KQED 88.5  - NPR San Francisco, CA (New Stream)",
+    "originalUrl": "http://streams.kqed.org/",
+    "url": "http://streams.kqed.org/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "2aa8ebfb-680d-43ce-bddb-249733909995": {
+    "name": "60sRadio (MRG.fm)",
+    "originalUrl": "http://listen.mrg.fm:8020/stream",
+    "url": "http://listen.mrg.fm:8020/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9f13e4e3-b35a-40b6-9cda-08a17137b9b7": {
+    "name": "intraNature Radio",
+    "originalUrl": "http://nap.casthost.net:8793/stream",
+    "url": "http://nap.casthost.net:8793/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "3b03b633-6db2-4aef-b6ff-88e30dd2de41": {
+    "name": "WQXR Holiday Channel",
+    "originalUrl": "http://stream.wqxr.org/qxr-special",
+    "url": "http://stream.wqxr.org/qxr-special",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96232d01-0601-11e8-ae97-52543be04c81": {
+    "name": "Hawaii Public Radio HPR-1 (KHPR)",
+    "originalUrl": "http://khpr-ice.streamguys1.com/khpr2",
+    "url": "http://khpr-ice.streamguys1.com/khpr2",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "fc1f86d6-a932-47b5-9d97-806a9ca1de80": {
+    "name": "BAGeL Radio",
+    "originalUrl": "http://ais-sa3.cdnstream1.com/2606_128.mp3",
+    "url": "http://ais-sa3.cdnstream1.com/2606_128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "113d7536-ce6f-42eb-b758-ec73f9de4852": {
+    "name": "HPR1 Traditional Classic Country",
+    "originalUrl": "http://us2.maindigitalstream.com:7713/stream",
+    "url": "http://us2.maindigitalstream.com:7713/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962263bc-0601-11e8-ae97-52543be04c81": {
+    "name": "WCSP 90.1 \"C-SPAN Radio\" Washington, DC",
+    "originalUrl": "http://26183.live.streamtheworld.com:3690/CSPANRADIO_SC",
+    "url": "http://26183.live.streamtheworld.com:3690/CSPANRADIO_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7be6c8fb-2c5c-477d-b503-5d650fc8a3a7": {
+    "name": "Culture Failure",
+    "originalUrl": "http://culturefailure.com:8000/;",
+    "url": "http://culturefailure.com:8000/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628160c-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - 70s FM",
+    "originalUrl": "http://bigrradio-edge1.cdnstream.com/5182_128",
+    "url": "http://bigrradio-edge1.cdnstream.com/5182_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "cb9eb6f5-2f54-477f-b43a-ea0606072294": {
+    "name": "Radio Pak Filmi",
+    "originalUrl": "http://s17.ssl-stream.com:8214/stream",
+    "url": "http://s17.ssl-stream.com:8214/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "24080e23-0e6d-4af2-99c4-d094f4da1a01": {
+    "name": "Christmas 365 - Santa's Radio (MP3)",
+    "originalUrl": "http://us3.streamingpulse.com/ssl/7038",
+    "url": "https://us3.streamingpulse.com/ssl/7038",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9618c35e-0601-11e8-ae97-52543be04c81": {
+    "name": "LuxuriaMusic",
+    "originalUrl": "http://ice10.securenetsystems.net/LUXOMP3",
+    "url": "http://cc181.cir.st/LUXOMP3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c2a3e9c6-af6c-4c5c-b356-f86912c6d0f2": {
+    "name": "LUXURIAMUSIC",
+    "originalUrl": "http://ice10.securenetsystems.net/LUXOMP3",
+    "url": "http://cc181.cir.st/LUXOMP3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "f4c1115e-4d2c-4ee7-be2c-394299a13e4a": {
+    "name": "Kids Public Radio Jabberwocky",
+    "originalUrl": "http://kidspublicradio.got.net:8000/jabberwocky",
+    "url": "http://kidspublicradio.got.net:8000/jabberwocky",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96153188-0601-11e8-ae97-52543be04c81": {
+    "name": "WQXR New York Public Radio \"Operavore\" Stream",
+    "originalUrl": "http://opera-stream.wqxr.org/operavore-tunein",
+    "url": "http://opera-stream.wqxr.org/operavore-tunein",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d5698481-5c1f-4123-8dc3-1983a491ccc1": {
+    "name": "Urban Radio - All The Hip Hop Hits",
+    "originalUrl": "http://hydra.cdnstream.com/1537_128",
+    "url": "http://hydra.cdnstream.com/1537_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9609b366-0601-11e8-ae97-52543be04c81": {
+    "name": "WFUV 90.7 Fordham University - New York, NY",
+    "originalUrl": "http://wfuv-onair.streamguys.org/onair-hi",
+    "url": "http://wfuv-onair.streamguys.org/onair-hi",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "fa4ce40b-0a96-435f-af94-d93f2c93bfa0": {
+    "name": "Big R Radio - Christmas Classics",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5190_128",
+    "url": "http://bigrradio.cdnstream1.com/5190_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9628984d-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - Country Mix",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5196_128",
+    "url": "http://bigrradio.cdnstream1.com/5196_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96282c1a-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - Country Gold",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5195_128",
+    "url": "http://bigrradio.cdnstream1.com/5195_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "f65eb633-a79f-4149-a8f0-e84e8673b2ce": {
+    "name": "Soma FM Bossa Beyond",
+    "originalUrl": "http://ice5.somafm.com/bossa-128-aac",
+    "url": "http://ice5.somafm.com/bossa-128-aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "15725b26-073d-4668-8e0a-4e91b9d6cea7": {
+    "name": "Smooth Jazz Global",
+    "originalUrl": "http://smoothjazz.cdnstream1.com/2585_320.mp3",
+    "url": "http://smoothjazz.cdnstream1.com/2585_320.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96233b6d-0601-11e8-ae97-52543be04c81": {
+    "name": "WFMU East Orange, NJ \"Radio Boredcast\" stream",
+    "originalUrl": "http://stream0.wfmu.org/do-or-diy",
+    "url": "http://stream0.wfmu.org/do-or-diy",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9b408354-bc6e-4138-8117-0cf9bc9caefc": {
+    "name": "91.5 WBEZ Chicago Public Radio",
+    "originalUrl": "http://stream.wbez.org/wbez128.mp3",
+    "url": "http://stream.wbez.org/wbez128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "ff00befa-fb4d-4ff3-a71a-66fce744d0f2": {
+    "name": "New Country 93.3",
+    "originalUrl": "http://www.ophanim.net:9170/live",
+    "url": "http://www.ophanim.net:9170/live",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96465ea1-0601-11e8-ae97-52543be04c81": {
+    "name": "WHUR 96.3 \"Howard University Radio\" Washington, DC",
+    "originalUrl": "http://whur.streamon.fm:8000/WHUR-48k.aac",
+    "url": "http://ais-sa1.streamon.fm/7028_48k.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "50a26055-bbe3-43f7-8ca4-ba6423d0419a": {
+    "name": "6forty Radio ",
+    "originalUrl": "http://radio.6forty.com:8000/6forty",
+    "url": "http://radio.6forty.com:8000/6forty",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96187adc-0601-11e8-ae97-52543be04c81": {
+    "name": "WHRB 95.3 - Harvard Radio Broadcasting - Cambridge, MA",
+    "originalUrl": "http://stream.whrb.org:8000/whrb-mp3",
+    "url": "http://stream.whrb.org:8000/whrb-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "24442b77-a85a-4b5a-8b9f-8516ca8c0ada": {
+    "name": "American Voice Radio Network (AVRN) 1",
+    "originalUrl": "http://ca9.rcast.net:8040/stream",
+    "url": "http://ca9.rcast.net:8040/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b06c07cf-7545-4905-9835-8c451229e5b5": {
+    "name": "Classic Oldies New York",
+    "originalUrl": "http://streaming.radio.co/s88a0bddf2/listen",
+    "url": "http://streaming.radio.co/s88a0bddf2/listen",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961e5d5c-0601-11e8-ae97-52543be04c81": {
+    "name": "KXLU 88.9FM Los Angeles, CA",
+    "originalUrl": "http://www.ednixon.com:8120/stream",
+    "url": "http://www.ednixon.com:8120/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "897fbd40-69af-11e8-b15b-52543be04c81": {
+    "name": "Radio Punjabi USA",
+    "originalUrl": "http://s2.voscast.com:7016/",
+    "url": "http://s2.voscast.com:7016/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96151623-0601-11e8-ae97-52543be04c81": {
+    "name": "KOPB 91.5 Oregon Public Broadcasting - Portland, OR",
+    "originalUrl": "http://stream1.opb.org/radio.mp3",
+    "url": "http://stream1.opb.org/radio.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "db8f3c40-8be6-4a3c-8767-ffcfae50b8dc": {
+    "name": "Frisky Deep [http]",
+    "originalUrl": "http://stream.deep.friskyradio.com/deep_mp3_high",
+    "url": "http://stream.deep.friskyradio.com/deep_mp3_high",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "60e63025-539a-11e8-a4d1-52543be04c81": {
+    "name": "181.fm The Beat",
+    "originalUrl": "http://listen.livestreamingservice.com/181-beat_64k.aac",
+    "url": "http://listen.livestreamingservice.com/181-beat_64k.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "0f5d9e68-626e-4bb3-a425-4d2e2aa615e4": {
+    "name": "181.FM 80s R&B",
+    "originalUrl": "http://listen.livestreamingservice.com/181-80srnb_64k.aac",
+    "url": "http://listen.livestreamingservice.com/181-80srnb_64k.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "15df1c87-b96e-4496-99ed-6513bb9ceacc": {
+    "name": "Travis County Police",
+    "originalUrl": "http://audio1.radioreference.com/907330774",
+    "url": "http://audio1.radioreference.com/907330774",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9647b768-0601-11e8-ae97-52543be04c81": {
+    "name": "Salsa One Radio",
+    "originalUrl": "http://server7.servistreaming.com:10006/stream",
+    "url": "http://server7.servistreaming.com:10006/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960a7283-0601-11e8-ae97-52543be04c81": {
+    "name": "Your Classical - Lullabies",
+    "originalUrl": "http://lullabies.stream.publicradio.org/lullabies.mp3",
+    "url": "http://lullabies.stream.publicradio.org/lullabies.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9638aa32-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - Party 181",
+    "originalUrl": "http://listen.181fm.com/181-party_128k.mp3",
+    "url": "http://listen.181fm.com/181-party_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b680db25-c170-417f-a530-d8ebbe32fdbc": {
+    "name": "181.FM - Chilled Out (USA) 128k mp3",
+    "originalUrl": "http://listen.181fm.com/181-chilled_128k.mp3",
+    "url": "http://listen.181fm.com/181-chilled_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9638aff6-0601-11e8-ae97-52543be04c81": {
+    "name": "181.FM - The Box (Urban)",
+    "originalUrl": "http://listen.181fm.com/181-thebox_128k.mp3",
+    "url": "http://listen.181fm.com/181-thebox_128k.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "2336abdc-aca1-4739-ba40-b3cfade8a021": {
+    "name": "WUMB Christmas Music 24/7 Music Stream",
+    "originalUrl": "http://wumb.streamguys1.com/wumb919hol",
+    "url": "http://wumb.streamguys1.com/wumb919hol",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9624977c-0601-11e8-ae97-52543be04c81": {
+    "name": "Radio Chann Pardesi",
+    "originalUrl": "http://mehramedia.com:8021/;",
+    "url": "http://mehramedia.com:8021/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c45f70d7-3d98-4f34-8cb8-e91e54212787": {
+    "name": "KPFK 90.7 FM Listener Sponsored Pacifica Radio",
+    "originalUrl": "http://stations.pacifica.org:7267/kpfk_128",
+    "url": "http://stations.pacifica.org:7267/kpfk_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c25fd146-82a7-4a34-a02c-7d6514339459": {
+    "name": "Got radio 50s",
+    "originalUrl": "http://gr02.cdnstream.com:8440/",
+    "url": "http://gr02.cdnstream.com:8440/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "00558d86-07a0-4785-8379-ae01c4d48a71": {
+    "name": "Outpost Radio - Christmas Oldies (VIP)",
+    "originalUrl": "http://christmasoldies.com/pvt102",
+    "url": "http://icecast.opost.com/rcxmasa874e1916104eb69b571743be17fd86d",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "bfd98b9f-f9bf-4f0c-ab2e-fc6c6dc951a9": {
+    "name": "Brown Noise",
+    "originalUrl": "http://uk1.internet-radio.com:8280/listen.pls&t=.m3u",
+    "url": "http://uk1.internet-radio.com:8280/listen.pls&t=.m3u",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96197030-0601-11e8-ae97-52543be04c81": {
+    "name": "KDRP-LP \"Sun Radio\" 100.1 FM Austin, TX",
+    "originalUrl": "http://ice10.securenetsystems.net/SUNRADIO",
+    "url": "http://ice10.securenetsystems.net/SUNRADIO",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "56c00295-cb2c-41e5-a237-10ff8804c7db": {
+    "name": "Sfliny 70's and 80's Hits",
+    "originalUrl": "http://ec4.yesstreaming.net:2210/",
+    "url": "http://ec4.yesstreaming.net:2210/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9614f26b-0601-11e8-ae97-52543be04c81": {
+    "name": "SomaFM Black Rock FM",
+    "originalUrl": "http://ice2.somafm.com/brfm-128-mp3",
+    "url": "http://ice2.somafm.com/brfm-128-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "357e3ed4-b13a-11e8-afe1-52543be04c81": {
+    "name": "The Outlaw",
+    "originalUrl": "http://ice24.securenetsystems.net/OUTLAW",
+    "url": "http://ice24.securenetsystems.net/OUTLAW",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "0aa6a62f-f0b7-4dd1-9d67-ccbefeabebfa": {
+    "name": "Boss Boss Radio | The Greatest Boss Hits Of All Time!",
+    "originalUrl": "http://streaming.live365.com/b26873_128mp3",
+    "url": "http://ais-edge90-dal03.cdnstream.com/b26873_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "282a4b90-39ce-420b-989c-beea194b4042": {
+    "name": "Radiostorm - Oldies 104",
+    "originalUrl": "http://streaming.live365.com/b09584_128mp3",
+    "url": "http://ais-edge90-dal03.cdnstream.com/b09584_128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "bb2ee2ae-92cc-4025-8edf-2b19652f9e03": {
+    "name": "WNTK News Talk 99.7",
+    "originalUrl": "http://natrix.sugarrivermedia.com:8000/wntk",
+    "url": "http://natrix.sugarrivermedia.com:8000/wntk",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "04fdc3cb-0958-4232-9f51-f946f937c0c6": {
+    "name": "SmoothLounge.com (320k MP3)",
+    "originalUrl": "http://smoothjazz.cdnstream1.com/2586_320.mp3",
+    "url": "http://smoothjazz.cdnstream1.com/2586_320.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "12d5717b-d863-4801-bcba-c274b13695d6": {
+    "name": "JEMP",
+    "originalUrl": "http://streaming.radio.co/sd71de59b3/listen",
+    "url": "http://streaming.radio.co/sd71de59b3/listen",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d09053d9-3766-48fc-9a6b-9db9409bf506": {
+    "name": "Funkology Radio",
+    "originalUrl": "http://ais-edge37-live365-dal02.cdnstream.com/a98761",
+    "url": "https://das-edge93-live365-dal05.cdnstream.com/a98761",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8dd8f884-2db0-4008-9564-8a6b93f0379a": {
+    "name": "Retro Album Rock",
+    "originalUrl": "http://ais-edge104-live365-dal02.cdnstream.com/a89824",
+    "url": "https://das-edge93-live365-dal05.cdnstream.com/a89824",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9641ff6b-0601-11e8-ae97-52543be04c81": {
+    "name": "WIBC 93.1 Indianapolis, IN",
+    "originalUrl": "http://18503.live.streamtheworld.com:3690/WIBCFMAAC_SC",
+    "url": "http://18503.live.streamtheworld.com:3690/WIBCFMAAC_SC",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "b25bbbff-e767-4275-bf88-46a7da629b89": {
+    "name": "Chillstep.info",
+    "originalUrl": "http://chillstep.info:1984/listen.mp3",
+    "url": "http://chillstep.info:1984/listen.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "dee67cb1-58f4-47b2-ac14-260578106550": {
+    "name": "Drone Radio (MRG.fm)",
+    "originalUrl": "http://listen.mrg.fm:8070/stream",
+    "url": "http://listen.mrg.fm:8070/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "82588236-c6d4-49db-a5bc-a927e435d1af": {
+    "name": "CLASSIC HITS RADIO",
+    "originalUrl": "http://classichitsradio.streamingmedia.it:8017/usa",
+    "url": "http://classichitsradio.streamingmedia.it:8017/usa",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "7c69ffcd-4901-405d-9ac0-c43f62af2a91": {
+    "name": "a.m. ambient",
+    "originalUrl": "http://radio.stereoscenic.com/ama-h",
+    "url": "http://radio.stereoscenic.com/ama-h",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962480aa-0601-11e8-ae97-52543be04c81": {
+    "name": "WVPS-HD3 Vermont Public Radio - BBC World Service Stream - Burlington, VT",
+    "originalUrl": "http://vprbbc.streamguys.net/vprbbc24.mp3",
+    "url": "http://vprbbc.streamguys.net/vprbbc24.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "db5b67b9-2239-44d7-885d-ea2120e65b61": {
+    "name": "Rockabilly 626",
+    "originalUrl": "http://ais-sa9.cdnstream1.com/1881_128",
+    "url": "http://ais-sa9.cdnstream1.com/1881_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "755c6eef-d476-4cbe-a565-cfee550172c7": {
+    "name": "Radio Dismuke",
+    "originalUrl": "http://stream2.early1900s.org:8000/",
+    "url": "http://stream2.early1900s.org:8000/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "1df00a4b-8661-4e28-bbe7-711574192ec4": {
+    "name": "Radio Dismuke",
+    "originalUrl": "http://stream2.early1900s.org:8000/",
+    "url": "http://stream2.early1900s.org:8000/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9621c453-0601-11e8-ae97-52543be04c81": {
+    "name": "Mason Dixon Generation 80's",
+    "originalUrl": "http://cc.net2streams.com:8260/stream",
+    "url": "http://cc.net2streams.com:8260/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961c45bb-0601-11e8-ae97-52543be04c81": {
+    "name": "KMUD 91.1 Redwood Community Radio, Garberville, CA",
+    "originalUrl": "http://live.str3am.com:2470/live",
+    "url": "http://live.str3am.com:2470/live",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96283356-0601-11e8-ae97-52543be04c81": {
+    "name": "WYMS 88.9 \"Radio Milwaukee\", WI",
+    "originalUrl": "http://radiomilwaukee.streamguys.net/live",
+    "url": "http://radiomilwaukee.streamguys.net/live",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "acd4d5fd-b4c9-4685-98d5-7d75309e5952": {
+    "name": "80s Metal FM - BESTNETRADiO",
+    "originalUrl": "http://bigrradio-edge1.cdnstream.com/5146_128",
+    "url": "http://bigrradio-edge1.cdnstream.com/5146_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "794c27c9-32b4-4e2d-8874-1b0188727459": {
+    "name": "Urban Radio - Lite R&B",
+    "originalUrl": "http://hydra.cdnstream.com/1539_backup",
+    "url": "http://hydra.cdnstream.com/1539_backup",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e21f0d28-6a55-4fd2-a63f-ff875b16c74f": {
+    "name": "Urban Radio - Smooth R&B",
+    "originalUrl": "http://hydra.cdnstream.com/1541_128",
+    "url": "http://hydra.cdnstream.com/1541_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "589949be-60a2-411e-b6c4-86b3bede2f01": {
+    "name": "Urban Radio - The Greatest R&B Hits",
+    "originalUrl": "http://hydra.cdnstream.com/1534_backup",
+    "url": "http://hydra.cdnstream.com/1534_backup",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "473aa701-43bd-4399-86aa-d58bf430b481": {
+    "name": "Guitar Genius",
+    "originalUrl": "http://pureplay.cdnstream1.com/6018_64.aac",
+    "url": "http://pureplay.cdnstream1.com/6018_64.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "5bd7f7a1-f14d-4d9d-b9bf-56581ed05afc": {
+    "name": "WAIL FM 99.5",
+    "originalUrl": "http://ice42.securenetsystems.net/WAIL",
+    "url": "http://ice42.securenetsystems.net/WAIL",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "9622c018-0601-11e8-ae97-52543be04c81": {
+    "name": "KKXT \"KXT 91.7\" Dallas, TX",
+    "originalUrl": "http://kera-ice.streamguys.us/kxtlive64aacplus",
+    "url": "http://kera-ice.streamguys.us/kxtlive64aacplus",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "96255788-0601-11e8-ae97-52543be04c81": {
+    "name": "KERA 90.1 Dallas, TX (AAC)",
+    "originalUrl": "http://kera-ice.streamguys.us/keraliveaacplus",
+    "url": "http://kera-ice.streamguys.us/keraliveaacplus",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "d1507cf9-4a88-4222-8a6d-5170306b413f": {
+    "name": "KHUG - Best Blues Rock Streaming Commercial Free",
+    "originalUrl": "http://noasrv.caster.fm:10070/khug",
+    "url": "http://noasrv.caster.fm:10070/khug",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b973dc9a-508d-44bc-afcb-15ca3c6cad80": {
+    "name": "Sam Meyers Classic Country",
+    "originalUrl": "http://s31.myradiostream.com:63224/;",
+    "url": "http://s31.myradiostream.com:63224/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "ffac33c8-1ce6-49d8-b7d2-2878d53615e2": {
+    "name": "SomaFM Groove Salad 2",
+    "originalUrl": "http://ice2.somafm.com/groovesalad2-128-aac",
+    "url": "http://ice2.somafm.com/groovesalad2-128-aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "776ee2d1-e60b-4e89-bd1c-551e7489fa29": {
+    "name": "Radio Paradise Beyond ",
+    "originalUrl": "http://stream.radioparadise.com/beyond-320",
+    "url": "http://stream.radioparadise.com/beyond-320",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "9582fa91-6aa7-49ef-bdf0-c1c2831f2003": {
+    "name": "hd radio - classic rock",
+    "originalUrl": "http://rosetta.shoutca.st:8352/stream",
+    "url": "http://rosetta.shoutca.st:8352/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96492edc-0601-11e8-ae97-52543be04c81": {
+    "name": "KOLA 99.9 Redlands, CA",
+    "originalUrl": "http://19253.live.streamtheworld.com/KOLAFMAAC_SC",
+    "url": "http://19253.live.streamtheworld.com/KOLAFMAAC_SC",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "961473eb-0601-11e8-ae97-52543be04c81": {
+    "name": "R/a/dio",
+    "originalUrl": "http://relay0.r-a-d.io/main.mp3",
+    "url": "http://relay0.r-a-d.io/main.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "ec7fc781-8609-4bbe-8c11-ffb4c4fa7046": {
+    "name": "24-7 The ‘80s",
+    "originalUrl": "http://antares.dribbcast.com:4424/stream",
+    "url": "http://antares.dribbcast.com:4424/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9627c869-0601-11e8-ae97-52543be04c81": {
+    "name": "KNBR 680 AM San Francisco, CA",
+    "originalUrl": "http://13743.live.streamtheworld.com/KNBRAM_SC",
+    "url": "http://13743.live.streamtheworld.com/KNBRAM_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "69e1e6ac-272f-4fb2-9f14-9bab8df14959": {
+    "name": "80s Channel (Star 104 / Radiostorm",
+    "originalUrl": "http://das-edge27-sa23-lax02.cdnstream.com/1069_128",
+    "url": "http://das-edge27-sa23-lax02.cdnstream.com/1069_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96154188-0601-11e8-ae97-52543be04c81": {
+    "name": "KCFR 90.1 Colorado Public Radio - News  - Denver, CO  MP3",
+    "originalUrl": "http://stream2.cprnetwork.org:8000/cpr1_lo",
+    "url": "http://stream2.cprnetwork.org:8000/cpr1_lo",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e4272718-72aa-4b48-9f0e-3a52cfbf06e6": {
+    "name": "ProgRock.com",
+    "originalUrl": "http://pavo.prostreaming.net:8012/stream",
+    "url": "http://pavo.prostreaming.net:8012/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8f079af6-9819-4022-9695-287fc0881ad7": {
+    "name": "Americana Boogie Radio",
+    "originalUrl": "http://us2.internet-radio.com:8416/",
+    "url": "http://us2.internet-radio.com:8416/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "89e791cd-1ef1-11ea-a955-52543be04c81": {
+    "name": "WRN North America",
+    "originalUrl": "http://shoutcast.wrn.org:8025/NAMAAP",
+    "url": "http://shoutcast.wrn.org:8025/NAMAAP",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7c6c088e-3faa-4a30-94ad-87ee753d9eab": {
+    "name": "Slow Radio",
+    "originalUrl": "http://stream1.slowradio.com/",
+    "url": "http://leopard.streemlion.com:7228/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96289092-0601-11e8-ae97-52543be04c81": {
+    "name": "Big R Radio - 80s FM",
+    "originalUrl": "http://bigrradio-edge1.cdnstream.com/5184_128",
+    "url": "http://bigrradio-edge1.cdnstream.com/5184_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "35d2eb52-7a58-11ea-8a3b-52543be04c81": {
+    "name": "Pearl Jam Ten Club Radio",
+    "originalUrl": "http://radio.nugs.net/pearljam",
+    "url": "https://radio.nugs.net/pearljam",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a2467612-281a-4fe3-a956-c242acd5fb41": {
+    "name": "Mystery Play ",
+    "originalUrl": "http://s4.voscast.com:7080/stream",
+    "url": "http://s4.voscast.com:7080/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a9da3485-8b44-4e19-a402-40b8e19a3b26": {
+    "name": "KIYU-FM 88.1 \"Big River Public Broadcasting\" Galena, AK ",
+    "originalUrl": "http://kiyu.streamguys1.com/live",
+    "url": "http://kiyu.streamguys1.com/live",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "d3f0c004-456f-11e9-aa55-52543be04c81": {
+    "name": "Classic Rock 105.5",
+    "originalUrl": "http://ice42.securenetsystems.net/WLTCHD2",
+    "url": "http://ice42.securenetsystems.net/WLTCHD2",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "6f09849a-6864-4415-9d0d-7f7055c45e69": {
+    "name": "Muddy's Musik-Café",
+    "originalUrl": "http://muddys.digistream.info:20398/",
+    "url": "http://muddys.digistream.info:20398/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9a463afd-f678-427d-af5e-963de3004445": {
+    "name": "SFLINY 80s Hits",
+    "originalUrl": "http://ec4.yesstreaming.net:2560/",
+    "url": "http://ec4.yesstreaming.net:2560/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961b27de-0601-11e8-ae97-52543be04c81": {
+    "name": "Allegheny Mountain Radio",
+    "originalUrl": "http://amber.streamguys.com:5750/",
+    "url": "http://amber.streamguys.com:5750/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "62c46a39-ab2a-11e9-88f4-52543be04c81": {
+    "name": "WERU Community Radio",
+    "originalUrl": "http://pacificaservice.org:8000/weru_128",
+    "url": "http://pacificaservice.org:8000/weru_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96491c1c-0601-11e8-ae97-52543be04c81": {
+    "name": "KOFX \"The Fox 92.3\" El Paso, TX",
+    "originalUrl": "http://18193.live.streamtheworld.com/KOFXFMAAC_SC",
+    "url": "http://18193.live.streamtheworld.com/KOFXFMAAC_SC",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "b05943d7-7238-4b44-8a3a-917f7595b031": {
+    "name": "Democracy Now!",
+    "originalUrl": "http://mpeg.democracynow.org:8000/stream-64",
+    "url": "http://mpeg.democracynow.org:8000/stream-64",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8d68a71c-d3c7-493a-bec9-5df5c6b3ef81": {
+    "name": "HPR2 Today’s Classic Country",
+    "originalUrl": "http://us2.maindigitalstream.com:7735/stream",
+    "url": "http://us2.maindigitalstream.com:7735/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9677c01c-0869-4e01-b2fb-b6136e2c9245": {
+    "name": "100.7 WHUD",
+    "originalUrl": "http://ais-sa1.streamon.fm/7833_128k.aac",
+    "url": "http://ais-sa1.streamon.fm/7833_128k.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "960bce10-0601-11e8-ae97-52543be04c81": {
+    "name": "KRCL 90.9 FM Salt Lake City, UT [high]",
+    "originalUrl": "http://stream.xmission.com/krcl-high",
+    "url": "http://stream.xmission.com/krcl-high",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "b4844481-c223-4fa0-9229-e0a19541c163": {
+    "name": "Classic Country (Star 104 / Radiostorm)",
+    "originalUrl": "http://das-edge27-sa23-lax02.cdnstream.com/1071_64",
+    "url": "http://das-edge27-sa23-lax02.cdnstream.com/1071_64",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "490556a2-12a8-4132-b9c0-a342d29cc577": {
+    "name": "106.1 Superhits Sageville WI",
+    "originalUrl": "http://14093.live.streamtheworld.com/KIYXFMAAC_SC",
+    "url": "http://14093.live.streamtheworld.com/KIYXFMAAC_SC",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "51fc40d0-3a15-4aa6-96ea-9286647c0c2d": {
+    "name": "70's Classics",
+    "originalUrl": "http://kea.cdnstream.com/1897_128",
+    "url": "http://kea.cdnstream.com/1897_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d16a3175-44c0-4cf7-9b1c-863b4d3fbd27": {
+    "name": "WUMB Contemporary Folk 24/7 Music Stream",
+    "originalUrl": "http://wumb.streamguys1.com/wumb919cf",
+    "url": "http://wumb.streamguys1.com/wumb919cf",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e78060f6-df8a-47ae-a507-a82f19ef81e0": {
+    "name": "KUPS 90.1 FM TACOMA WA",
+    "originalUrl": "http://nap.casthost.net:8244/stream",
+    "url": "http://nap.casthost.net:8244/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "afa001bf-c1c6-46d8-af58-277089829fbe": {
+    "name": "WFRY-FM 97.5 MHz Watertown, New York Froggy 97",
+    "originalUrl": "http://ice66.securenetsystems.net/WFRY",
+    "url": "http://ice66.securenetsystems.net/WFRY",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "d9e8429a-606b-4286-afa7-6c9c1a0a4a1b": {
+    "name": "The Ranch ",
+    "originalUrl": "http://loveradio.stream:8010/theranch/",
+    "url": "http://loveradio.stream:8010/theranch/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0b53b3ed-30a5-4d94-8337-af9a4374041e": {
+    "name": "Big R Radio - 100.3 The Rock Mix",
+    "originalUrl": "http://bigrradio.cdnstream1.com/5172_128",
+    "url": "http://bigrradio.cdnstream1.com/5172_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962500c1-0601-11e8-ae97-52543be04c81": {
+    "name": "WFAE 90.7 Charlotte, NC",
+    "originalUrl": "http://wfae.iad.streamguys1.com/wfae1",
+    "url": "http://wfae.iad.streamguys1.com/wfae1",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9624f546-0601-11e8-ae97-52543be04c81": {
+    "name": "WFUV \"24-7 Music\" New York, NY",
+    "originalUrl": "http://wfuv-music.streamguys.org/music-hi",
+    "url": "http://wfuv-music.streamguys.org/music-hi",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9637ebd3-0601-11e8-ae97-52543be04c81": {
+    "name": "Brooklyn FM",
+    "originalUrl": "http://stream.bfmradio.us:8020/;",
+    "url": "http://stream.bfmradio.us:8020/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "79878499-d42a-4451-83bd-3d3177cf3be7": {
+    "name": "CHRISTMAS STATION (MP3)",
+    "originalUrl": "http://streaming.live365.com/a48206",
+    "url": "http://das-edge15-live365-dal02.cdnstream.com/a48206",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "962560b0-0601-11e8-ae97-52543be04c81": {
+    "name": "WPSU 91.5 Penn State University - State College, PA",
+    "originalUrl": "http://wpsu-ice.streamguys1.com/wpsu1",
+    "url": "http://wpsu-ice.streamguys1.com/wpsu1",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "583e39f3-f783-41cd-83e4-c435db425480": {
+    "name": "XRAY.FM",
+    "originalUrl": "http://listen.xray.fm:8000/stream",
+    "url": "http://listen.xray.fm:8000/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96098312-0601-11e8-ae97-52543be04c81": {
+    "name": "WQXR Q2 New York Public Radio",
+    "originalUrl": "http://q2stream.wqxr.org/q2",
+    "url": "http://q2stream.wqxr.org/q2",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "f9e007c6-be1e-452a-a82e-00ca49d859ae": {
+    "name": "Classic Rock West Coast Radio",
+    "originalUrl": "http://s2.yesstreaming.net:7168/stream",
+    "url": "http://s2.yesstreaming.net:7168/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "59945a2f-7878-486f-aa93-f8ebf8e36443": {
+    "name": "3ABN Radio Latino",
+    "originalUrl": "http://war.str3am.com:7180/Latino",
+    "url": "http://war.str3am.com:7180/Latino",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "ef7e1f28-e052-4ce7-b725-3ae6f0df68fe": {
+    "name": "Hollow Earth Radio",
+    "originalUrl": "http://centova.rockhost.com:8001/stream",
+    "url": "http://centova.rockhost.com:8001/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0b04b11d-d5d7-426e-9967-195c31ea8c65": {
+    "name": "WHRV 89.5 FM Public Radio Eastern Virginia",
+    "originalUrl": "http://whrv.mediaplayer.whro.org/128",
+    "url": "http://whrv.mediaplayer.whro.org/128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "61d56712-bac5-4919-a932-c5e28a70d3aa": {
+    "name": "TheBest.Fm",
+    "originalUrl": "http://nr12.newradio.it:8630/stream",
+    "url": "http://nr12.newradio.it:8630/stream",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "9644e7d0-0601-11e8-ae97-52543be04c81": {
+    "name": "KKXA \"KXA 1520\" & 101.1 Everett, WA",
+    "originalUrl": "http://www.ophanim.net:9410/stream",
+    "url": "http://www.ophanim.net:9410/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4823a3c1-dc2c-423b-942a-db06b5f75f4c": {
+    "name": "ClassicFM-M-Movies",
+    "originalUrl": "http://media-the.musicradio.com/ClassicFM-M-Movies",
+    "url": "http://media-the.musicradio.com/ClassicFM-M-Movies",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "964627d7-0601-11e8-ae97-52543be04c81": {
+    "name": "WLVL 1340 & & 105.3 Lockport, NY",
+    "originalUrl": "http://hemnos.cdnstream.com/1426_64",
+    "url": "http://hemnos.cdnstream.com/1426_64",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "6e701421-8592-40c3-be2f-4bb432cc6fb9": {
+    "name": "95alive Audio Book Library",
+    "originalUrl": "http://95alive.net:8020/radio.mp3",
+    "url": "http://95alive.net:8020/radio.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "c80aeffb-4606-4eab-9c7e-9319865e9615": {
+    "name": "95alive Little Lizzards",
+    "originalUrl": "http://95alive.net:8020/radio.mp3",
+    "url": "http://95alive.net:8020/radio.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b15add6d-bf7b-44c0-8583-6614a1f59b3f": {
+    "name": "DC Naat Radio",
+    "originalUrl": "http://s33.myradiostream.com:13872/;",
+    "url": "http://s33.myradiostream.com:13872/;",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "7e66ac92-e6bc-4c6e-9656-4a289816100e": {
+    "name": "Carbon Sound",
+    "originalUrl": "http://current.stream.publicradio.org/carbonsound.mp3",
+    "url": "http://current.stream.publicradio.org/carbonsound.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "f9efc24d-58c6-11e9-a622-52543be04c81": {
+    "name": "The Journey FM",
+    "originalUrl": "http://ic.liberty.edu:8000/WRVL",
+    "url": "http://ic.liberty.edu:8000/WRVL",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "d01fa980-5928-49ca-8383-8b8ca41fec28": {
+    "name": "ZRewind",
+    "originalUrl": "http://ice.zradio.org/t/low.aac",
+    "url": "http://ice.zradio.org/t/low.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "50df7f2e-5d61-4c9b-ba45-16254735e703": {
+    "name": "Folk Alley Holiday",
+    "originalUrl": "http://freshgrass.streamguys1.com/folkalley-holiday-128mp3",
+    "url": "http://freshgrass.streamguys1.com/folkalley-holiday-128mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "2a66f141-f2ee-4ebd-b0e9-cfece33c9863": {
+    "name": "DOO WOP FOREVER - CALM RADIO",
+    "originalUrl": "http://streams.calmradio.com:19028/stream",
+    "url": "http://streams.calmradio.com:19028/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "aec36449-6263-41e3-9309-0e8d95c1d90a": {
+    "name": "KVGC Oldies (MP3 128)",
+    "originalUrl": "http://ingest2.cdnstream1.com:7080/2314_128.mp3",
+    "url": "http://ingest2.cdnstream1.com:7080/2314_128.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "963c93ed-0601-11e8-ae97-52543be04c81": {
+    "name": "KMOJ 89.9 Minneapolis, MN",
+    "originalUrl": "http://skyradio.streamguys1.com/live-mp3",
+    "url": "http://skyradio.streamguys1.com/live-mp3",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "93f1ac4f-919d-49c1-8640-5e520724bea2": {
+    "name": "Sleepbot",
+    "originalUrl": "http://backupstream.sleepbot.com:8096/seb",
+    "url": "http://backupstream.sleepbot.com:8096/seb",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961f5f58-0601-11e8-ae97-52543be04c81": {
+    "name": "KERA 90.1 Dallas, TX (MP3)",
+    "originalUrl": "http://kera-ice.streamguys.us/keralive",
+    "url": "http://kera-ice.streamguys.us/keralive",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "5ea65e23-cae0-4bbd-b267-c7fecdf95476": {
+    "name": "TALK 97.3FM - 990AM WEEB",
+    "originalUrl": "http://ice.weeb990.com:8000/weeb990",
+    "url": "http://ice.weeb990.com:8000/weeb990",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "28205b21-b257-4898-b54d-440ce0a31cc2": {
+    "name": "1-krbx",
+    "originalUrl": "http://radioboise-ice.streamguys1.com/live",
+    "url": "http://radioboise-ice.streamguys1.com/live",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "36fa2514-719a-45aa-97cf-6e6f9e3c66a8": {
+    "name": "RBN ",
+    "originalUrl": "http://cast2.my-control-panel.com/proxy/rbn/stream",
+    "url": "http://cast2.my-control-panel.com/proxy/rbn/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960da3ae-0601-11e8-ae97-52543be04c81": {
+    "name": "WORT 89.9 Madison, WI",
+    "originalUrl": "http://stream.wort-fm.org:8000/high.mp3",
+    "url": "http://stream.wort-fm.org:8000/high.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961ee267-0601-11e8-ae97-52543be04c81": {
+    "name": "WCLK 91.9 Atlanta, GA",
+    "originalUrl": "http://20603.live.streamtheworld.com/WCLKFM_SC",
+    "url": "http://20603.live.streamtheworld.com/WCLKFM_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "54810717-9626-4e4f-941b-664506603100": {
+    "name": "KZUM 89.3 - Lincoln, NE",
+    "originalUrl": "http://us4.internet-radio.com:8030/stream",
+    "url": "http://us4.internet-radio.com:8030/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "961a762f-0601-11e8-ae97-52543be04c81": {
+    "name": "KPOO 89.5 San Francisco, CA",
+    "originalUrl": "http://amber.streamguys.com:5220/xstream",
+    "url": "http://amber.streamguys.com:5220/xstream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b294bf46-7c1d-45ba-b852-71c5b26298ac": {
+    "name": "ShoutDRIVE | Dance Music for North America from Los Angeles",
+    "originalUrl": "http://geostream.cdn.shoutdrive.com/sd-aac-hi",
+    "url": "http://geostream.cdn.shoutdrive.com/sd-aac-hi",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0a02df07-8a25-43d0-85c9-215105a84643": {
+    "name": "ShoutDRIVE | Dance Music for North America from Los Angeles",
+    "originalUrl": "http://geostream.cdn.shoutdrive.com/sd-aac-hi",
+    "url": "http://geostream.cdn.shoutdrive.com/sd-aac-hi",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "96260f22-0601-11e8-ae97-52543be04c81": {
+    "name": "WWNO Jazz Stream - University of New Orleans, LA",
+    "originalUrl": "http://tektite.streamguys1.com:5140/wwnojazz-mp3",
+    "url": "http://tektite.streamguys1.com:5140/wwnojazz-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "a2273562-32cb-4f1a-a020-8cf199521eac": {
+    "name": "Babe Radio",
+    "originalUrl": "http://usa14.fastcast4u.com:5252/;",
+    "url": "http://usa14.fastcast4u.com:5252/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e8ba180f-982e-4d87-ad90-487c49f1842e": {
+    "name": "HD Radio - The Party Mix (USA) 128k mp3",
+    "originalUrl": "http://hdradiopartymix-rfritschka.radioca.st/;",
+    "url": "http://hdradiopartymix-rfritschka.radioca.st/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "df5748d5-1f8a-11e8-a334-52543be04c81": {
+    "name": "Doo-Wop Radio",
+    "originalUrl": "http://66.59.109.207:9000/",
+    "url": "http://www.doowopradio.com:8000/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "963a6996-0601-11e8-ae97-52543be04c81": {
+    "name": "Bob Dylan Tracks",
+    "originalUrl": "http://outpostradio.com/listen/dtracks",
+    "url": "http://listen1.outpostradio.com/dtracks",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "e4b6a22a-3cd2-4176-b80a-0f94773aa1bb": {
+    "name": "Family Life Radio",
+    "originalUrl": "http://icecast.streammyflr.org:8080/FLRstream",
+    "url": "http://icecast.streammyflr.org:8080/FLRstream",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "9626276a-0601-11e8-ae97-52543be04c81": {
+    "name": "KANU 91.5 \"Kansas Public Radio\" Lawrence, KS",
+    "originalUrl": "http://streaming.kansaspublicradio.org:8000/kpr1",
+    "url": "http://streaming.kansaspublicradio.org:8000/kpr1",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "b0947465-5824-11e8-b0ce-52543be04c81": {
+    "name": "181.FM The Office",
+    "originalUrl": "http://listen.livestreamingservice.com/181-office_64k.aac",
+    "url": "http://listen.livestreamingservice.com/181-office_64k.aac",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "94f97f2d-b7c0-4bea-9c0c-4cf939f33add": {
+    "name": "99.7 LA INVASORA",
+    "originalUrl": "http://streamingcwsradio30.com:8044/;",
+    "url": "http://streamingcwsradio30.com:8044/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "4d78da09-446a-402e-8dd7-a2942fb135a5": {
+    "name": "wuga",
+    "originalUrl": "http://wuga-ice.streamguys1.com/live-mp3",
+    "url": "http://wuga-ice.streamguys1.com/live-mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "36dba8d7-0d13-427d-8050-8489cfd7138c": {
+    "name": "89.1 WIDR FM",
+    "originalUrl": "http://widrfm.net/stream",
+    "url": "http://widrfm.net/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "70fb580c-5639-11e9-a4d7-52543be04c81": {
+    "name": "Ocean Beach Radio",
+    "originalUrl": "http://ophanim.net:7130/;",
+    "url": "http://ophanim.net:7130/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "43e2276f-3ccd-496b-9c87-39dcf311b28c": {
+    "name": "KJTM \"98.9 & 107.9 TiM FM\" Omaha, Nebraska",
+    "originalUrl": "http://14223.live.streamtheworld.com/SP_R3055238_SC",
+    "url": "http://14223.live.streamtheworld.com/SP_R3055238_SC",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "0213599f-765b-4956-9cd2-07f4961382a3": {
+    "name": "HOT HITZ 80'",
+    "originalUrl": "http://s1.reliastream.com:9900/stream",
+    "url": "http://s1.reliastream.com:9900/stream",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960b39cb-0601-11e8-ae97-52543be04c81": {
+    "name": "WBAA Jazz 101.3 HD-2 West Lafayette, IN",
+    "originalUrl": "http://purdue.streamguys1.com/wbaa-jazz",
+    "url": "http://purdue.streamguys1.com/wbaa-jazz",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "0ef85225-d189-4e3b-badd-562459341a87": {
+    "name": "Urban Radio - Gospel Hits",
+    "originalUrl": "http://hydra.cdnstream.com/1535_128",
+    "url": "http://hydra.cdnstream.com/1535_128",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "6c6d573c-c3af-11e9-8502-52543be04c81": {
+    "name": "KLKK-FM 103.7 North Iowa's Classic Rock, Clear Lake, Iowa",
+    "originalUrl": "http://ice6.securenetsystems.net/KLKK",
+    "url": "http://ice6.securenetsystems.net/KLKK",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "ee787b71-9a8f-11e8-a767-52543be04c81": {
+    "name": "WNPR 90.5 Connecticut Public Radio - Meriden, CT",
+    "originalUrl": "http://26103.live.streamtheworld.com/WNPRFM_SC",
+    "url": "http://26103.live.streamtheworld.com/WNPRFM_SC",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "960ad5ce-0601-11e8-ae97-52543be04c81": {
+    "name": "WCBN 88.3 Ann Arbor, MI",
+    "originalUrl": "http://floyd.wcbn.org:8000/wcbn-hi.mp3",
+    "url": "http://floyd.wcbn.org:8000/wcbn-hi.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "9ff16372-f398-4ae6-93fd-d0d614ebbc18": {
+    "name": "WCBN",
+    "originalUrl": "http://floyd.wcbn.org:8000/wcbn-hi.mp3",
+    "url": "http://floyd.wcbn.org:8000/wcbn-hi.mp3",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8e931aed-9e2a-4efa-8061-a80b35096cb5": {
+    "name": "113.FM Elevator",
+    "originalUrl": "http://113fm-atunwadigital.streamguys1.com/1010",
+    "url": "http://113fm-atunwadigital.streamguys1.com/1010",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "6ba0698c-dddc-49d6-abd7-60d170e746dc": {
+    "name": "K‑LOVE Country & Folk",
+    "originalUrl": "http://orbit.citrus3.com:8268/stream",
+    "url": "http://orbit.citrus3.com:8268/stream",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "962533f9-0601-11e8-ae97-52543be04c81": {
+    "name": "KGLT 91.9 \"Montana State University\" Bozeman, MT",
+    "originalUrl": "http://shoutcast.kglt.net:8000/;",
+    "url": "http://shoutcast.kglt.net:8000/;",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "8c0bee6f-cfee-474d-bf52-b88174dc5ca2": {
+    "name": "Taal radio",
+    "originalUrl": "http://radio.punjabrocks.com:9998/",
+    "url": "http://radio.punjabrocks.com:9998/",
+    "kind": "mp3",
+    "verified": true,
+    "country": "US"
+  },
+  "7c7b3d80-db0f-48ea-87c8-1775a6274932": {
+    "name": "WCSN 105.7 FM Orange Beach",
+    "originalUrl": "http://ice41.securenetsystems.net/WCSN",
+    "url": "http://ice41.securenetsystems.net/WCSN",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
+  },
+  "9625f0d2-0601-11e8-ae97-52543be04c81": {
+    "name": "WFCR 88.5 New England Public Radio - Amherst, MA",
+    "originalUrl": "http://nepr.iad.streamguys1.com/WFCR",
+    "url": "http://nepr.iad.streamguys1.com/WFCR",
+    "kind": "aac",
+    "verified": true,
+    "country": "US"
   }
 }
