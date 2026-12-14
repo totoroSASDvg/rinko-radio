@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+vm.runInThisContext(fs.readFileSync('public/directory.js','utf8'));
+const D=globalThis.RadioDirectory;
+const all={country:'TW',name:'',mode:'all'},popular={...all,mode:'popular'};
+let params=D.query(all,120);assert.equal(params.get('offset'),'120');assert.equal(params.get('limit'),'61');assert.equal(params.get('is_https'),null);assert.equal(params.get('hidebroken'),'false');assert.equal(params.get('order'),'name');
+params=D.query(popular);assert.equal(params.get('hidebroken'),'true');assert.equal(params.get('order'),'clickcount');
+const rows=Array.from({length:173},(_,i)=>({stationuuid:'id-'+i,name:'Station '+i,url:(i%2?'http://':'https://')+'radio.example/'+i,lastcheckok:i%3?1:0}));
+let state={stations:[],offset:0,more:true};let pages=0;
+while(state.more){state=D.mergePage(state.stations,rows.slice(state.offset,state.offset+61),state.offset);pages++}
+assert.equal(pages,3);assert.equal(state.stations.length,173);assert.equal(state.offset,173);assert.equal(state.more,false);assert(state.stations.some(st=>!D.info(st).inline));assert(state.stations.some(st=>st.lastcheckok===0));
+let merged=D.mergePage([rows[0]], [rows[0],rows[1]],60);assert.equal(merged.stations.length,2);assert.equal(merged.offset,62);
+assert.equal(D.safeURL('javascript:alert(1)'),null);assert.equal(D.safeURL('data:text/html,hello'),null);assert.equal(D.safeURL('https://user:secret@example.com'),null);
+const external=D.info({url:'http://stream.example/live',homepage:'https://station.example/'});assert.equal(external.inline,false);assert.equal(external.external,'https://station.example/');
+const fallback=D.info({url_resolved:'javascript:alert(1)',url:'https://stream.example/live'});assert.equal(fallback.inline,true);
+const aline={builtin:true,stationuuid:D.ALINE_UUID,name:'A-Line Radio',url:'www.apple-line.com/'};
+assert.equal(D.withAline([{...aline,builtin:false}],all,aline).length,1);assert.equal(D.withAline([], {...all,country:'JP'},aline).length,0);assert.equal(D.withAline([], {...all,name:'aline'},aline).length,1);assert.equal(D.withAline([], {...all,name:'jazz'},aline).length,0);
+assert.equal(D.withAline([{stationuuid:'another-aline',name:'A-Line 青春電台'}],all,aline).length,2);
+console.log('Passed: unfiltered protocols, popular/all modes, 3-page listing, UUID deduplication, unsafe links, HTTP official fallback, A-Line placement');

@@ -24,9 +24,9 @@ function move(n){const a=filtered(),i=a.indexOf(current);select(a[i<0?n>0?0:a.le
 id('next').onclick=()=>move(1);id('prev').onclick=()=>move(-1);id('fav').onclick=()=>toggle(current);query.oninput=render
 function render(){
 const [name,f,c,d,u]=current
-id('freq').textContent=current[6]==='official'?'WEB  /  A-Line 直播':f?'FM  '+f+'  MHz  /  北部':'WEB  /  自訂串流'
+id('freq').textContent=current[6]?.mode==='external'?'WEB  /  官網收聽':current[6]==='official'?'WEB  /  A-Line 直播':f?'FM  '+f+'  MHz  /  北部':'WEB  /  自訂串流'
 $('h1').textContent=name;id('desc').textContent=d
-id('play').innerHTML=icon(9)+(current[6]==='official'?'播放 A-Line':f?'官網收聽':'播放串流')
+id('play').innerHTML=icon(9)+(current[6]?.mode==='external'?'外部收聽':current[6]==='official'?'播放 A-Line':f?'官網收聽':'播放串流')
 id('fav').innerHTML=icon(6);id('fav').style.color=liked(current)?'#b22d18':'';id('fav').className=liked(current)?'liked':''
 id('fav').setAttribute('aria-pressed',liked(current))
 id('dial').innerHTML=Array.from({length:101},(_,i)=>'<span class="'+(i===Math.round((+f-88)*5)?'active':i%10?'':'major')+'">'+(i%10?'':88+i/5)+'</span>').join('')
@@ -41,7 +41,7 @@ card.innerHTML='<button class="station"><i class="art" style="background:'+['#b8
 let label=card.querySelector('span');label.textContent=s[0];let sub=document.createElement('small');sub.textContent=(s[1]?'FM '+s[1]:'WEB')+' · '+s[2];label.append(sub);if(s[6]==='official'){let detail=document.createElement('small');detail.textContent='流行音樂・生活資訊';label.append(detail)}
 card.firstChild.onclick=()=>{select(s);window.scrollTo({top:0,behavior:'smooth'})}
 let heart=card.lastChild;heart.setAttribute('aria-label','收藏 '+s[0]);heart.setAttribute('aria-pressed',liked(s));heart.onclick=()=>toggle(s)
-if(!s[1]&&!s[6]){let del=document.createElement('button');del.textContent='×';del.className='delete';del.title='刪除電台';del.onclick=()=>{if(confirm('刪除 '+s[0]+'？')){custom=custom.filter(x=>x!==s);set('channels',custom);if(liked(s))toggle(s);select(s===current?base[0]:current)}};card.append(del)}
+if(custom.includes(s)){let del=document.createElement('button');del.textContent='×';del.className='delete';del.title='刪除電台';del.onclick=()=>{if(confirm('刪除 '+s[0]+'？')){custom=custom.filter(x=>x!==s);set('channels',custom);if(liked(s))toggle(s);select(s===current?base[0]:current)}};card.append(del)}
 list.append(card)}
 }
 id('play').onclick=()=>{if(current[6]==='official'){openOfficial();return}if(current[1]){window.open('https://'+current[4],'_blank','noopener,noreferrer');return}
