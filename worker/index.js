@@ -1,3 +1,26 @@
+// RFC 1321 MD5 for the broadcaster's ASCII playback-signature input.
+// Signing parameters are supplied through server secrets and never shipped as assets.
+function alineMD5(input){
+ const data=new TextEncoder().encode(input),n=Math.ceil((data.length+9)/64)*64,padded=new Uint8Array(n);padded.set(data);padded[data.length]=128;
+ const view=new DataView(padded.buffer);view.setUint32(n-8,data.length*8,true);view.setUint32(n-4,Math.floor(data.length/536870912),true);
+ const shifts=[7,12,17,22,5,9,14,20,4,11,16,23,6,10,15,21];let state=[0x67452301,0xefcdab89,0x98badcfe,0x10325476];
+ for(let offset=0;offset<n;offset+=64){let [a,b,c,d]=state;
+  for(let i=0;i<64;i++){let f,g;if(i<16){f=(b&c)|(~b&d);g=i}else if(i<32){f=(d&b)|(~d&c);g=(5*i+1)%16}else if(i<48){f=b^c^d;g=(3*i+5)%16}else{f=c^(b|~d);g=(7*i)%16}
+   const shift=shifts[Math.floor(i/16)*4+i%4],value=(a+f+Math.floor(Math.abs(Math.sin(i+1))*4294967296)+view.getUint32(offset+g*4,true))|0;
+   const next=(b+((value<<shift)|(value>>>(32-shift))))|0;a=d;d=c;c=b;b=next;
+  }state=state.map((x,i)=>(x+[a,b,c,d][i])|0);
+ }
+ const result=new Uint8Array(16),out=new DataView(result.buffer);state.forEach((v,i)=>out.setInt32(i*4,v,true));return btoa(String.fromCharCode(...result)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function appAlineSource(request,cors,env){
+ const headers={...cors,'Cache-Control':'no-store','Content-Type':'application/json; charset=utf-8'},ip=new URL(request.url).searchParams.get('ip')||'';
+ const parts=ip.split('.');if(parts.length!==4||parts.some(p=>!/^\d{1,3}$/.test(p)||Number(p)>255)||parts.map(Number).join('.')!==ip)return new Response('{"error":"Invalid playback IP"}',{status:400,headers});
+ if(!env?.ALINE_SIGNING_1||!env?.ALINE_SIGNING_2)return new Response('{"error":"Playback service unavailable"}',{status:503,headers});
+ const now=Math.floor(Date.now()/1000)+28800,expire1=now+300,expire2=now+172800,resource='/live/RA000001/';
+ const query=new URLSearchParams({token1:alineMD5(resource+expire1+ip+env.ALINE_SIGNING_1),token2:alineMD5(resource+expire2+ip+env.ALINE_SIGNING_2),expire1:String(expire1),expire2:String(expire2)});
+ return Response.json({url:'https://applelineradiow-hichannel.cdn.hinet.net'+resource+'chunklist.m3u8?'+query,refreshAfter:240},{headers});
+}
+
 async function presence(request,env,cors){
  const u=new URL(request.url),headers={...cors,'Content-Type':'application/json','Cache-Control':'no-store'};
  try{
@@ -89,6 +112,7 @@ export default {
   if(path==='/presence'){const o=request.headers.get('Origin');if(o&&o!==new URL(request.url).origin&&o.toLowerCase()!==allowedOrigin)return new Response('Forbidden',{status:403});return presence(request,env,cors)}
   if (!['GET','HEAD'].includes(request.method)) return new Response('Method not allowed',{status:405});
   if(path.startsWith('/relay/'))return radioRelay(request,cors);
+  if(path==='/aline/app-source')return appAlineSource(request,cors,env);
   if(path.startsWith('/aline/'))return alineRelay(request,cors);
   const asset=assets[path==='/'?'/index.html':path];
   if(!asset)return new Response('Not found',{status:404});
