@@ -1,3 +1,33 @@
+const alineDiscovery='https://ipget2.apple-line.com/alinePlayer.php';
+function alineTarget(value){
+ try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='applelineradiow-hichannel.cdn.hinet.net'&&!u.port&&!u.username&&!u.password&&/^\/live\/RA000001\/(?:playlist\.m3u8|chunklist(?:_[0-9]+)?\.m3u8|media_[0-9]+\.ts)$/.test(u.pathname)?u:null}catch{return null}
+}
+function rewriteAline(text,base,origin){
+ if(!text.trimStart().startsWith('#EXTM3U'))throw Error('Invalid playlist');
+ const resource=value=>{const target=alineTarget(new URL(value,base).href);if(!target)throw Error('Invalid resource');return origin+'/aline/resource?source='+encodeURIComponent(target.href)};
+ return text.split(/\r?\n/).map(line=>!line.trim()?line:line.startsWith('#')?line.replace(/URI="([^"]+)"/g,(_,value)=>'URI="'+resource(value)+'"'):resource(line.trim())).join('\n');
+}
+async function alineRelay(request,cors){
+ const url=new URL(request.url),root=url.pathname==='/aline/chunklist.m3u8';
+ if(!root&&url.pathname!=='/aline/resource')return new Response('Not found',{status:404,headers:cors});
+ try{
+  let target;
+  if(root){
+   const discovery=await fetch(alineDiscovery,{headers:{'Cache-Control':'no-cache','Referer':'https://ipget2.apple-line.com/radio_alineweb.php'},signal:AbortSignal.timeout(15000),redirect:'error'});
+   if(!discovery.ok)throw Error('Discovery unavailable');
+   target=alineTarget((await discovery.text()).trim());
+  }else target=alineTarget(url.searchParams.get('source'));
+  if(!target)return new Response('Unsupported resource',{status:400,headers:cors});
+  const upstream=await fetch(target.href,{headers:{'Referer':'https://ipget2.apple-line.com/radio_alineweb.php'},signal:AbortSignal.timeout(15000),redirect:'error'});
+  if(!upstream.ok){await upstream.body?.cancel();throw Error('Stream unavailable')}
+  const playlist=target.pathname.endsWith('.m3u8');
+  const body=playlist?rewriteAline(await upstream.text(),target.href,url.origin):upstream.body;
+  const headers={...cors,'Content-Type':playlist?'application/vnd.apple.mpegurl':'video/mp2t','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
+  if(request.method==='HEAD'){if(!playlist)await upstream.body?.cancel();return new Response(null,{headers})}
+  return new Response(body,{headers});
+ }catch{return new Response('A-Line stream unavailable',{status:502,headers:{...cors,'Cache-Control':'no-store'}})}
+}
+
 
 function relayURL(value){try{const u=new URL(value);if(!['http:','https:'].includes(u.protocol)||u.username||u.password||/^(localhost|.*\.(local|internal))$/i.test(u.hostname))return null;if(/^\d+\.\d+\.\d+\.\d+$/.test(u.hostname)){const [a,b]=u.hostname.split('.').map(Number);if(a===0||a===10||a===127||a===169&&b===254||a===172&&b>=16&&b<=31||a===192&&b===168||a>=224)return null}if(u.hostname.includes(':'))return null;return u}catch{return null}}
 function relayResource(value,entry){const u=relayURL(value),base=new URL(entry.url);if(!u||u.origin!==base.origin||!u.pathname.startsWith(base.pathname.slice(0,base.pathname.lastIndexOf('/')+1))||!/\.(m3u8|ts|m4s|mp4|aac|mp3)$/i.test(u.pathname))return null;try{if(decodeURIComponent(u.pathname).split('/').some(p=>p==='..'||p==='.'))return null}catch{return null}return u.href}
@@ -44,15 +74,7 @@ export default {
   if(request.method==='OPTIONS'&&(path.startsWith('/aline/')||path.startsWith('/relay/')))return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Max-Age':'86400'}});
   if (!['GET','HEAD'].includes(request.method)) return new Response('Method not allowed',{status:405});
   if(path.startsWith('/relay/'))return radioRelay(request,cors);
-  if(path.startsWith('/aline/')) {
-   const name=path.slice(7);
-   if(name!=='chunklist.m3u8'&&!/^media_\d+\.ts$/.test(name)) return new Response('Not found',{status:404});
-   try {
-    const upstream=await fetch('http://202-39-43-67.hinet-ip.hinet.net:1935/live/RA000001/'+name,{signal:AbortSignal.timeout(15000),redirect:'manual'});
-    if(!upstream.ok){console.error('A-Line upstream status',upstream.status);return new Response('Stream unavailable',{status:502})}
-    return new Response(request.method==='HEAD'?null:upstream.body,{headers:{...cors,'Content-Type':name.endsWith('.m3u8')?'application/vnd.apple.mpegurl':'video/mp2t','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
-   } catch(error) {console.error('A-Line upstream error',error.message);return new Response('Stream unavailable',{status:502}); }
-  }
+  if(path.startsWith('/aline/'))return alineRelay(request,cors);
   const asset=assets[path==='/'?'/index.html':path];
   if(!asset)return new Response('Not found',{status:404});
   return new Response(request.method==='HEAD'?null:asset.body,{headers:{'Content-Type':asset.type,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'}});
