@@ -1,3 +1,16 @@
+async function presence(request,env,cors){
+ const u=new URL(request.url),headers={...cors,'Content-Type':'application/json','Cache-Control':'no-store'};
+ try{
+  if(request.method==='POST'){
+   const token=u.searchParams.get('id');if(!/^[0-9a-f-]{36}$/.test(token||''))return new Response('{}',{status:400,headers});
+   await env.DB.prepare('INSERT INTO radio_presence (id, seen) VALUES (?, ?) ON CONFLICT(id) DO UPDATE SET seen=excluded.seen').bind(token,Date.now()).run();
+   await env.DB.prepare('DELETE FROM radio_presence WHERE seen < ?').bind(Date.now()-120000).run();
+  }else if(request.method!=='GET')return new Response('{}',{status:405,headers});
+  const row=await env.DB.prepare('SELECT COUNT(*) AS count FROM radio_presence WHERE seen >= ?').bind(Date.now()-120000).first();
+  return Response.json({count:row.count,windowSeconds:120},{headers});
+ }catch{return new Response(JSON.stringify({count:null}),{status:503,headers})}
+}
+
 const alineDiscovery='https://ipget2.apple-line.com/alinePlayer.php';
 function alineTarget(value){
  try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='applelineradiow-hichannel.cdn.hinet.net'&&!u.port&&!u.username&&!u.password&&/^\/live\/RA000001\/(?:playlist\.m3u8|chunklist(?:_[0-9]+)?\.m3u8|media_[0-9]+\.ts)$/.test(u.pathname)?u:null}catch{return null}
@@ -8,24 +21,25 @@ function rewriteAline(text,base,origin){
  return text.split(/\r?\n/).map(line=>!line.trim()?line:line.startsWith('#')?line.replace(/URI="([^"]+)"/g,(_,value)=>'URI="'+resource(value)+'"'):resource(line.trim())).join('\n');
 }
 async function alineRelay(request,cors){
- const url=new URL(request.url),root=url.pathname==='/aline/chunklist.m3u8';
+ const url=new URL(request.url),root=['/aline/chunklist.m3u8','/aline/source'].includes(url.pathname);let stage='discovery';
  if(!root&&url.pathname!=='/aline/resource')return new Response('Not found',{status:404,headers:cors});
  try{
   let target;
   if(root){
-   const discovery=await fetch(alineDiscovery,{headers:{'Cache-Control':'no-cache','Referer':'https://ipget2.apple-line.com/radio_alineweb.php'},signal:AbortSignal.timeout(15000),redirect:'error'});
-   if(!discovery.ok)throw Error('Discovery unavailable');
+   const discovery=await fetch(alineDiscovery+'?_='+Date.now(),{headers:{'Cache-Control':'no-cache','User-Agent':'Mozilla/5.0','Referer':'https://ipget2.apple-line.com/radio_alineweb.php'},signal:AbortSignal.timeout(15000),redirect:'manual'});
+   if(!discovery.ok)throw Error('discovery-'+discovery.status);
    target=alineTarget((await discovery.text()).trim());
   }else target=alineTarget(url.searchParams.get('source'));
   if(!target)return new Response('Unsupported resource',{status:400,headers:cors});
-  const upstream=await fetch(target.href,{headers:{'Referer':'https://ipget2.apple-line.com/radio_alineweb.php'},signal:AbortSignal.timeout(15000),redirect:'error'});
-  if(!upstream.ok){await upstream.body?.cancel();throw Error('Stream unavailable')}
+  if(url.pathname==='/aline/source')return Response.json({url:target.href},{headers:{...cors,'Cache-Control':'no-store'}});
+  stage='upstream';const upstream=await fetch(target.href,{headers:{'Referer':'https://ipget2.apple-line.com/radio_alineweb.php','User-Agent':'Mozilla/5.0'},signal:AbortSignal.timeout(15000),redirect:'manual'});
+  if(!upstream.ok){await upstream.body?.cancel();throw Error('upstream-'+upstream.status)}
   const playlist=target.pathname.endsWith('.m3u8');
   const body=playlist?rewriteAline(await upstream.text(),target.href,url.origin):upstream.body;
   const headers={...cors,'Content-Type':playlist?'application/vnd.apple.mpegurl':'video/mp2t','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};
   if(request.method==='HEAD'){if(!playlist)await upstream.body?.cancel();return new Response(null,{headers})}
   return new Response(body,{headers});
- }catch{return new Response('A-Line stream unavailable',{status:502,headers:{...cors,'Cache-Control':'no-store'}})}
+ }catch(error){return new Response('A-Line stream unavailable' ,{status:502,headers:{...cors,'Cache-Control':'no-store','X-Aline-Error':/^((discovery|upstream)-[0-9]+|Invalid playlist|Invalid resource)$/.test(error.message)?error.message:stage+'-'+error.name}})}
 }
 
 
@@ -66,12 +80,13 @@ async function radioRelay(request,cors){
  }catch(error){console.error('Radio relay',match[1],error.message);return new Response('Radio source unavailable',{status:502,headers:cors})}
 }
 export default {
- async fetch(request) {
+ async fetch(request, env) {
   const path = new URL(request.url).pathname;
   const origin=request.headers.get('Origin');
   const allowedOrigin='https://totorosasdvg.github.io';
   const cors=origin&&origin.toLowerCase()===allowedOrigin?{'Access-Control-Allow-Origin':origin,'Vary':'Origin'}:{};
-  if(request.method==='OPTIONS'&&(path.startsWith('/aline/')||path.startsWith('/relay/')))return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, HEAD, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Max-Age':'86400'}});
+  if(request.method==='OPTIONS'&&(path.startsWith('/aline/')||path.startsWith('/relay/')||path==='/presence'))return new Response(null,{status:204,headers:{...cors,'Access-Control-Allow-Methods':'GET, HEAD, POST, OPTIONS','Access-Control-Allow-Headers':'Range','Access-Control-Max-Age':'86400'}});
+  if(path==='/presence'){const o=request.headers.get('Origin');if(o&&o!==new URL(request.url).origin&&o.toLowerCase()!==allowedOrigin)return new Response('Forbidden',{status:403});return presence(request,env,cors)}
   if (!['GET','HEAD'].includes(request.method)) return new Response('Method not allowed',{status:405});
   if(path.startsWith('/relay/'))return radioRelay(request,cors);
   if(path.startsWith('/aline/'))return alineRelay(request,cors);
